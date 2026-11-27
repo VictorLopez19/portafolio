@@ -1,0 +1,37 @@
+@import "/src/styles/extend.scss";
+
+[data-reveal="pending"] {
+    opacity: 0;
+}
+
+// La animación no usa "forwards": al terminar, el elemento vuelve a sus estilos normales
+// y conserva sus efectos propios (hover, transiciones, etc.).
+[data-reveal="visible"] {
+    animation: scroll-reveal-up 0.75s cubic-bezier(0.22, 0.8, 0.24, 1) backwards;
+    animation-delay: calc(var(--reveal-index, 0) * 70ms);
+}
+
+[data-reveal="visible"][data-reveal-type="zoom"] {
+    animation-name: scroll-reveal-zoom;
+}
+
+@keyframes scroll-reveal-up {
+    from {
+        opacity: 0;
+        transform: translateY(32px);
+    }
+}
+
+@keyframes scroll-reveal-zoom {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.94);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    [data-reveal] {
+        opacity: 1 !important;
+        animation: none !important;
+    }
+}

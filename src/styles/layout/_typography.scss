@@ -1,5 +1,4 @@
 /**
- * @author Ryan Balieiro
  * @description This file contains the customization of the typography.
  */
 
@@ -94,4 +93,18 @@ $lead-sizes: (
             font-size: map-get($size, sm)!important;
         }
     }
+}
+
+.article-text-excerpt,
+.article-cards-item-content-description,
+.article-info-list-item-info-text,
+.article-portfolio-item-body-description,
+.article-skills-item-description,
+.article-facts-item-info-description,
+.article-thread-item-content,
+.article-timeline-item-info-for-timelines-body-text {
+    text-align: justify !important;
+    hyphens: none;
+    overflow-wrap: normal;
+    word-break: normal;
 }

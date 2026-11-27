@@ -7,6 +7,7 @@ import {useNavigation} from "/src/providers/NavigationProvider.jsx"
 import LayoutNavigation from "/src/components/layout/LayoutNavigation.jsx"
 import LayoutImageCache from "/src/components/layout/LayoutImageCache.jsx"
 import LayoutSlideshow from "/src/components/layout/LayoutSlideshow.jsx"
+import ScrollReveal from "/src/components/capabilities/ScrollReveal.jsx"
 
 function Portfolio() {
     const data = useData()
@@ -31,8 +32,10 @@ function Portfolio() {
     const categoryLinks = navigation.categoryLinks
 
     return (
-        <Layout id={"react-portfolio"}
+        <Layout id={"portfolio"}
                 backgroundStyle={backgroundStyle}>
+            <ScrollReveal/>
+
             <LayoutImageCache profile={profile}
                               settings={settings}
                               sections={sections}/>

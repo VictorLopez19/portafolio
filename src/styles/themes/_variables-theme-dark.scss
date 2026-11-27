@@ -1,5 +1,4 @@
 /**
- * @author Ryan Balieiro
  * @description Dark theme colors.
  *
  * What each color represents:
@@ -31,29 +30,29 @@
 
 @import "theme-variables-builder";
 
-$primary: #9dff8e;
-$secondary: #a4afb5;
-$dark: #161616;
-$danger: #fdd2d2;
-$muted: #6c757d;
+$primary: #2fd8ff;
+$secondary: #a5a9e6;
+$dark: #0a0c2b;
+$danger: #ffc9d6;
+$muted: #6d74a8;
 
-$base-bg: #0c0c0c;
-$base-bg-light: #181818;
-$base-bg-dark: #090909;
+$base-bg: #070a1d;
+$base-bg-light: #131757;
+$base-bg-dark: #03061a;
 
-$texts: #EEEEEE;
-$texts-inverted: #111111;
+$texts: #e8ecff;
+$texts-inverted: #070a1d;
 
-$base-container-bg: #191919;
-$base-popover-bg: #0e0e0e;
+$base-container-bg: #0c1030;
+$base-popover-bg: #080b26;
 $base-boards: lighten($base-container-bg, 3%);
 $base-info-badges: lighten($dark, 3%);
 $empty: darken($base-container-bg, 3%);
-$empty-accent: #131313;
+$empty-accent: #0a0d2a;
 
-$borders: #1D1D1D;
-$scrollbar-track: #101010;
-$scrollbar-thumb: #32343a;
+$borders: #1c2158;
+$scrollbar-track: #080b24;
+$scrollbar-thumb: #4a3fb0;
 
 :root {
     @include build-theme(

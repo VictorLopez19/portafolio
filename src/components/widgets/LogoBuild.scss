@@ -1,0 +1,118 @@
+@import "/src/styles/extend.scss";
+
+svg.logo-build {
+    width: min(62vmin, 380px);
+    height: auto;
+    overflow: visible;
+    display: block;
+
+    // Estado inicial: todo oculto hasta que se activa "run".
+    .logo-build-halo { opacity: 0; }
+    .logo-build-fill, .logo-build-bevel, .logo-build-spec { opacity: 0; }
+    .logo-build-outline, .logo-build-circuit {
+        fill: none;
+        stroke-dasharray: 1 1;
+        stroke-dashoffset: 1;
+    }
+    .logo-build-outline {
+        stroke: #2fd8ff;
+        stroke-width: 6.5;
+        stroke-linejoin: miter;
+    }
+    .logo-build-circuit {
+        stroke: #38bdf8;
+        stroke-width: 2.6;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        opacity: 0.7;
+    }
+    .logo-build-spec {
+        stroke: #e3e9ff;
+        stroke-width: 3;
+        stroke-linecap: round;
+    }
+    .logo-build-node {
+        fill: none;
+        stroke: #38bdf8;
+        stroke-width: 2.6;
+        opacity: 0;
+        transform-box: fill-box;
+        transform-origin: center;
+        transform: scale(0.2);
+    }
+
+    // Orden de construcción: cada cristal arranca un poco después del anterior.
+    .logo-build-shard-1 { --t: 0s; }
+    .logo-build-shard-3 { --t: 0.25s; }
+    .logo-build-shard-4 { --t: 0.5s; }
+    .logo-build-shard-2 { --t: 0.7s; }
+
+    .logo-build-fill, .logo-build-bevel, .logo-build-spec {
+        transform-box: fill-box;
+        transform-origin: center;
+    }
+}
+
+svg.logo-build-run {
+    .logo-build-halo {
+        animation: logo-build-halo-in 1.2s ease-out 0.1s forwards,
+                   logo-build-breathe 3s ease-in-out 2.8s infinite;
+    }
+    .logo-build-outline {
+        animation: logo-build-draw 0.85s cubic-bezier(0.65, 0, 0.35, 1) calc(0.1s + var(--t)) forwards;
+    }
+    .logo-build-fill {
+        animation: logo-build-fill-in 0.7s ease-out calc(0.75s + var(--t)) forwards;
+    }
+    .logo-build-bevel {
+        animation: logo-build-fill-in 0.7s ease-out calc(0.95s + var(--t)) forwards;
+    }
+    .logo-build-spec {
+        animation: logo-build-spec-in 0.5s ease-out calc(1.4s + var(--t)) forwards;
+    }
+    .logo-build-circuit {
+        animation: logo-build-draw 0.9s ease-in-out calc(1.3s + var(--t) * 0.6) forwards;
+    }
+    .logo-build-node {
+        animation: logo-build-pop 0.45s cubic-bezier(0.3, 1.6, 0.5, 1) calc(2s + var(--t) * 0.4) forwards;
+    }
+}
+
+@keyframes logo-build-draw {
+    to { stroke-dashoffset: 0; }
+}
+
+@keyframes logo-build-fill-in {
+    from { opacity: 0; transform: scale(0.94); }
+    to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes logo-build-spec-in {
+    from { opacity: 0; }
+    to   { opacity: 0.6; }
+}
+
+@keyframes logo-build-pop {
+    from { opacity: 0; transform: scale(0.2); }
+    to   { opacity: 0.85; transform: scale(1); }
+}
+
+@keyframes logo-build-halo-in {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+@keyframes logo-build-breathe {
+    0%, 100% { opacity: 1; }
+    50%      { opacity: 0.55; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    svg.logo-build {
+        .logo-build-halo, .logo-build-fill, .logo-build-bevel { opacity: 1; }
+        .logo-build-spec { opacity: 0.6; }
+        .logo-build-outline, .logo-build-circuit { stroke-dashoffset: 0; }
+        .logo-build-node { opacity: 0.85; transform: none; }
+    }
+    svg.logo-build-run * { animation: none !important; }
+}

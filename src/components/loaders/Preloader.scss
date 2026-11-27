@@ -3,7 +3,7 @@
 div.preloader-window {
     position: fixed;
     z-index: $z-index-loader;
-    background-color: $loader-background;
+    background: radial-gradient(circle at 50% 42%, #111550 0%, #070a1d 55%, #03061a 100%);
     color: $loader-contrast;
 
     width: 100vw;
@@ -14,6 +14,7 @@ div.preloader-window {
     align-items: center;
     justify-content: center;
     padding: 20px;
+    cursor: pointer;
 }
 
 div.preloader-window-hidden {
@@ -32,23 +33,44 @@ div.preloader-window-content {
 }
 
 div.preloader-window-info {
-    margin-top: 12px;
-    transition: 0.3s opacity ease-out, 0.3s transform ease-out;
-}
-
-div.preloader-window-info-hidden {
-    opacity: 0;
-    transform: translateY(30px);
-    transition: none;
-}
-
-div.preloader-window-info-title {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-div.preloader-window-info-developer {
-    opacity: 0.5;
+    margin-top: 18px;
     text-align: center;
+    opacity: 0;
+    transform: translateY(18px);
+}
+
+div.preloader-window-info-visible {
+    animation: preloader-info-in 0.7s ease-out 2s forwards;
+}
+
+h5.preloader-window-info-title {
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #e8ecff;
+
+    strong {
+        color: #2fd8ff;
+    }
+}
+
+div.preloader-window-info-subtitle {
+    margin-top: 6px;
+    opacity: 0.55;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+}
+
+@keyframes preloader-info-in {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    div.preloader-window-info {
+        opacity: 1;
+        transform: none;
+        animation: none !important;
+    }
 }

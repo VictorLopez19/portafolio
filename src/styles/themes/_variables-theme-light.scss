@@ -1,5 +1,4 @@
 /**
- * @author Ryan Balieiro
  * @description Light theme colors.
  *
  * What each color represents:
@@ -33,31 +32,31 @@
 
 @import "theme-variables-builder";
 
-$primary: #269366;
-$secondary: darken(#798287, 10%);
-$dark: #d1ead6;
+$primary: #5b3fd6;
+$secondary: darken(#7a82b8, 10%);
+$dark: #dfe3ff;
 $danger: #932626;
-$muted: #7c8d7f;
+$muted: #7c82ad;
 
-$base-bg: #91d7aa;
-$base-bg-light: #a6e3b8;
-$base-bg-dark: #7ecb94;
+$base-bg: #b9c4ff;
+$base-bg-light: #cdd5ff;
+$base-bg-dark: #a6b3fa;
 
-$texts: #202521;
-$texts-inverted: #EEE;
+$texts: #12143a;
+$texts-inverted: #f1f3ff;
 
-$base-container-bg: #f5faf6;
-$base-container-bg-accent: #c2e9d0;
-$base-popover-bg: #cae1d4;
-$base-boards: lighten(#e6f6ea, 1%);
-$base-info-badges: lighten(#d2e8d8, 3%);
+$base-container-bg: #f6f7ff;
+$base-container-bg-accent: #cfd6ff;
+$base-popover-bg: #dfe3ff;
+$base-boards: lighten(#e9ecff, 1%);
+$base-info-badges: lighten(#dadfff, 3%);
 $empty: #ffffff;
 
-$borders: #eaf6eb;
+$borders: #e7eaff;
 $borders-nav-mobile: rgba(white, 0.15);
 $borders-nav-mobile-accent: rgba(white, 0.6);
-$scrollbar-track: #daf5e1;
-$scrollbar-thumb: #55bd91;
+$scrollbar-track: #e1e5ff;
+$scrollbar-thumb: #8e7de8;
 
 [data-theme="light"] {
     @include build-theme(

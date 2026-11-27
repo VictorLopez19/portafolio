@@ -1,22 +1,19 @@
 {
-    "name": "Mark Choi",
-
+    "name": "Victor López",
     "profilePictureUrl": "images/pictures/profile-picture-{theme}.jpg",
     "resumePdfUrl": "",
-
     "statusCircleVisible": true,
     "statusCircleVariant": "available",
     "statusCircleHoverMessage": "status_message_available_for_freelance",
-
     "locales": {
         "en": {
-            "localized_name": "Mark Choi",
-            "localized_name_stylized": " [[Mark {{Choi}}]]",
+            "localized_name": "Victor López",
+            "localized_name_stylized": " [[Victor {{López}}]]",
             "status_message_available_for_freelance": "Available for freelance!",
             "roles": [
                 "Backend Developer",
                 "Frontend Developer",
-                "DevOps Engineer",
+                "Network administrator",
                 "UX Designer"
             ],
             "name_pronunciation_ipa": "/mark chwe/",
@@ -27,31 +24,9 @@
             "roles": [
                 "Desarrollador Backend",
                 "Desarrollador Frontend",
-                "Ingeniero DevOps",
+                "Aministrador de redes",
                 "Diseñador UX"
             ]
-        },
-        "fr": {
-            "status_message_available_for_freelance": "Disponible pour freelance !",
-            "roles": [
-                "Développeur Backend",
-                "Développeur Frontend",
-                "Ingénieur DevOps",
-                "Designer UX"
-            ]
-        },
-        "ko": {
-            "localized_name": "최민석",
-            "localized_name_stylized": "{{최}}민석",
-            "status_message_available_for_freelance": "프리랜스 가능합니다!",
-            "roles": [
-                "백엔드 개발자",
-                "프론트엔드 개발자",
-                "데브옵스 엔지니어",
-                "UX 디자이너"
-            ],
-            "name_pronunciation_ipa": "/chwe min-seok/",
-            "name_pronunciation_audio_url": "audio/korean-name-pronunciation.mp3"
         }
     }
 }
