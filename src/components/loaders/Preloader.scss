@@ -60,6 +60,27 @@ div.preloader-window-info-subtitle {
     text-transform: uppercase;
 }
 
+div.preloader-window-light {
+    background: radial-gradient(circle at 50% 42%, #f6f7ff 0%, #cdd5ff 55%, #b9c4ff 100%);
+    color: #12143a;
+
+    h5.preloader-window-info-title {
+        color: #12143a;
+
+        strong {
+            color: #5b3fd6;
+        }
+    }
+
+    svg.logo-build .logo-build-outline {
+        stroke: #139fd3;
+    }
+
+    svg.logo-build .logo-build-halo {
+        display: none;
+    }
+}
+
 @keyframes preloader-info-in {
     to {
         opacity: 1;

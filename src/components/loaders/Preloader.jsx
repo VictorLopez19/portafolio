@@ -1,21 +1,21 @@
 import "./Preloader.scss"
-import React, { useEffect, useState } from 'react'
+import React, {useEffect, useState} from 'react'
 import LogoBuild from "/src/components/widgets/LogoBuild.jsx"
-import { useScheduler } from "/src/hooks/scheduler.js"
-import { useUtils } from "/src/hooks/utils.js"
-import { useConstants } from "/src/hooks/constants.js"
+import {useScheduler} from "/src/hooks/scheduler.js"
+import {useUtils} from "/src/hooks/utils.js"
+import {useConstants} from "/src/hooks/constants.js"
 
 const PreloaderState = {
-    NONE: { id: 0, key: "none" },
-    PREPARING: { id: 1, key: "preparing" },
-    SHOWING: { id: 2, key: "showing" },
-    SHOWN: { id: 3, key: "shown" },
-    READY_TO_HIDE: { id: 4, key: "readyToHide" },
-    HIDING: { id: 5, key: "hiding" },
-    HIDDEN: { id: 6, key: "hidden" },
+    NONE:               { id: 0, key: "none" },
+    PREPARING:          { id: 1, key: "preparing" },
+    SHOWING:            { id: 2, key: "showing" },
+    SHOWN:              { id: 3, key: "shown" },
+    READY_TO_HIDE:      { id: 4, key: "readyToHide" },
+    HIDING:             { id: 5, key: "hiding" },
+    HIDDEN:             { id: 6, key: "hidden" },
 }
 
-function Preloader({ children, preloaderSettings }) {
+function Preloader({ children, preloaderSettings, defaultThemeId }) {
     const scheduler = useScheduler()
     const utils = useUtils()
     const constants = useConstants()
@@ -23,6 +23,7 @@ function Preloader({ children, preloaderSettings }) {
     const enabled = preloaderSettings?.enabled
     const title = preloaderSettings?.title || ""
     const subtitle = preloaderSettings?.subtitle || ""
+    const themeId = utils.storage.getPreferredTheme() || defaultThemeId || "dark"
 
     const [state, setState] = useState(PreloaderState.NONE)
     const [didLoadAllImages, setDidLoadAllImages] = useState(false)
@@ -38,7 +39,7 @@ function Preloader({ children, preloaderSettings }) {
     useEffect(() => {
         setState(PreloaderState.NONE)
 
-        if (!enabled) {
+        if(!enabled) {
             setState(PreloaderState.HIDDEN)
             return
         }
@@ -50,7 +51,7 @@ function Preloader({ children, preloaderSettings }) {
      * @listens PreloaderState.PREPARING
      */
     useEffect(() => {
-        if (state !== PreloaderState.PREPARING || !didLoadAllImages)
+        if(state !== PreloaderState.PREPARING || !didLoadAllImages)
             return
         utils.dom.setBodyScrollEnabled(false)
         scheduler.clearAllWithTag(tag)
@@ -61,7 +62,7 @@ function Preloader({ children, preloaderSettings }) {
      * @listens PreloaderState.SHOWING
      */
     useEffect(() => {
-        if (state !== PreloaderState.SHOWING)
+        if(state !== PreloaderState.SHOWING)
             return
         scheduler.clearAllWithTag(tag)
         scheduler.schedule(() => {
@@ -73,7 +74,7 @@ function Preloader({ children, preloaderSettings }) {
      * @listens PreloaderState.SHOWN
      */
     useEffect(() => {
-        if (state !== PreloaderState.SHOWN)
+        if(state !== PreloaderState.SHOWN)
             return
         scheduler.clearAllWithTag(tag)
         scheduler.schedule(() => {
@@ -85,11 +86,11 @@ function Preloader({ children, preloaderSettings }) {
      * @listens PreloaderState.READY_TO_HIDE
      */
     useEffect(() => {
-        if (state !== PreloaderState.READY_TO_HIDE)
+        if(state !== PreloaderState.READY_TO_HIDE)
             return
         scheduler.clearAllWithTag(tag)
 
-        if (utils.storage.getWindowVariable("stayOnThePreloaderScreen"))
+        if(utils.storage.getWindowVariable("stayOnThePreloaderScreen"))
             return
 
         let timePassed = 0
@@ -102,7 +103,7 @@ function Preloader({ children, preloaderSettings }) {
             const noImagesFound = timePassed >= 4 && imageCount === 0
             const didLoadEnoughTime = timePassed >= 5
 
-            if (didLoadAllImages || noImagesFound || didLoadEnoughTime) {
+            if(didLoadAllImages || noImagesFound || didLoadEnoughTime) {
                 setState(PreloaderState.HIDING)
             }
         }, 100, tag)
@@ -112,7 +113,7 @@ function Preloader({ children, preloaderSettings }) {
      * @listens PreloaderState.HIDING
      */
     useEffect(() => {
-        if (state !== PreloaderState.HIDING)
+        if(state !== PreloaderState.HIDING)
             return
 
         scheduler.clearAllWithTag(tag)
@@ -126,17 +127,16 @@ function Preloader({ children, preloaderSettings }) {
      * @listens PreloaderState.HIDDEN
      */
     useEffect(() => {
-        if (state !== PreloaderState.HIDDEN)
+        if(state !== PreloaderState.HIDDEN)
             return
         scheduler.clearAllWithTag(tag)
         utils.dom.setBodyScrollEnabled(true)
         document.body.classList.add(constants.HTML_CLASSES.bodyAfterLoading)
     }, [state === PreloaderState.HIDDEN])
 
-
     const _onSkip = () => {
         // Solo se puede saltar mientras la animación está en curso.
-        if (state.id < PreloaderState.SHOWING.id || state.id >= PreloaderState.HIDING.id)
+        if(state.id < PreloaderState.SHOWING.id || state.id >= PreloaderState.HIDING.id)
             return
         setState(PreloaderState.HIDING)
     }
@@ -145,21 +145,22 @@ function Preloader({ children, preloaderSettings }) {
         <div className={`preloader-content-wrapper`}>
             {shouldShowPreloaderWindow && (
                 <PreloaderWindow title={title}
-                    subtitle={subtitle}
-                    setDidLoadAllImages={setDidLoadAllImages}
-                    showElements={shouldShowContentElements}
-                    isHiding={isHiding} 
-                    onSkip={_onSkip} />
+                                 subtitle={subtitle}
+                                 setDidLoadAllImages={setDidLoadAllImages}
+                                 showElements={shouldShowContentElements}
+                                 isHiding={isHiding}
+                                 themeId={themeId}
+                                 onSkip={_onSkip}/>
             )}
 
             {shouldShowContent && (
-                <PreloaderContent children={children} />
+                <PreloaderContent children={children}/>
             )}
         </div>
     )
 }
 
-function PreloaderWindow({ title, subtitle, setDidLoadAllImages, showElements, isHiding, onSkip }) {
+function PreloaderWindow({ title, subtitle, setDidLoadAllImages, showElements, isHiding, themeId, onSkip }) {
     const hiddenClass = isHiding ?
         `preloader-window-hidden` : ``
 
@@ -173,16 +174,17 @@ function PreloaderWindow({ title, subtitle, setDidLoadAllImages, showElements, i
     }, [])
 
     return (
-        <div className={`preloader-window ${hiddenClass}`} onClick={onSkip}>
+        <div className={`preloader-window preloader-window-${themeId} ${hiddenClass}`}
+             onClick={onSkip}>
             <div className={`preloader-window-content`}>
-                <LogoBuild run={showElements} />
+                <LogoBuild run={showElements}/>
 
                 <div className={`preloader-window-info ${infoClass}`}>
                     <h5 className={`lead-2 mb-0 preloader-window-info-title`}
-                        dangerouslySetInnerHTML={{ __html: title }} />
+                        dangerouslySetInnerHTML={{__html: title}}/>
 
                     <div className={`preloader-window-info-subtitle text-4`}
-                        dangerouslySetInnerHTML={{ __html: subtitle }} />
+                         dangerouslySetInnerHTML={{__html: subtitle}}/>
                 </div>
             </div>
         </div>

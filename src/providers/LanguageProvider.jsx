@@ -38,7 +38,7 @@ function LanguageProvider({ children, supportedLanguages, defaultLanguageId, app
         }
 
         // If no preferred language is found, use the default language.
-        const autoDetectedLanguage = allLanguages.find(language => navigator.language.includes(language['id'])) || defaultLanguage
+        const autoDetectedLanguage = defaultLanguage
         setSelectedLanguageId(autoDetectedLanguage?.id || allLanguages[0].id)
     }, [])
 

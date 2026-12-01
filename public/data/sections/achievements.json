@@ -34,105 +34,109 @@
             "items": [
                 {
                     "id": 1,
-                    "img": "",
-                    "faIcon": "fa-solid fa-life-ring",
+                    "img": null,
+                    "faIcon": "fa-brands fa-aws",
                     "faIconColors": {
-                        "bg": "#326CE5",
-                        "fill": "#EEE"
+                        "bg": "#232F3E",
+                        "fill": "#FF9900"
                     },
                     "date": {
-                        "year": 2020,
-                        "month": 12
+                        "year": 2026,
+                        "month": 9
                     },
                     "link": {
-                        "href": "https://www.linuxfoundation.org/",
+                        "href": "https://www.credly.com/earner/earned/badge/d879c525-7ef6-4353-8d5a-cbc44a356f72",
                         "tooltipString": "see_certification"
                     },
                     "locales": {
                         "en": {
-                            "title": "The {{Linux Foundation}}",
-                            "text": "Certified Kubernetes Administrator (CKA)"
+                            "title": "{{Amazon Web Services}}",
+                            "text": "AWS Academy Graduate - Cloud Foundations"
                         },
                         "es": {
-                            "text": "Administrador de Kubernetes Certificado (CKA)"
+                            "title": "{{Amazon Web Services}}",
+                            "text": "Graduado de AWS Academy - Fundamentos de la Nube - Insignia de Formación"
                         }
                     }
                 },
                 {
                     "id": 2,
-                    "img": "",
-                    "faIcon": "fa-brands fa-aws",
+                    "img": null,
+                    "faIcon": "fa-solid fa-user-shield",
                     "faIconColors": {
-                        "bg": "#FFD700",
-                        "fill": "#111"
+                        "bg": "#312E81",
+                        "fill": "#A5B4FC"
                     },
                     "date": {
-                        "year": 2021,
-                        "month": 5
+                        "year": 2026,
+                        "month": 1
                     },
                     "link": {
-                        "href": "https://www.aws.com/",
+                        "href": "https://www.credly.com/earner/earned/badge/9e4e86c6-a3c0-4f8c-b81c-2d9b42c27a8b",
                         "tooltipString": "see_certification"
                     },
                     "locales": {
                         "en": {
-                            "title": "{{Amazon}} Web Services",
-                            "text": "AWS Certified Solutions Architect – Associate"
+                            "title": "{{Cybersecurity}}",
+                            "text": "Junior Cybersecurity Analyst Career Path"
                         },
                         "es": {
-                            "text": "Arquitecto de Soluciones Certificado por AWS - Asociado"
+                            "title": "{{Ciberseguridad}}",
+                            "text": "Trayectoria de formación de Analista Junior de Ciberseguridad"
                         }
                     }
                 },
                 {
                     "id": 3,
-                    "img": "",
-                    "faIcon": "fa-brands fa-java",
+                    "img": null,
+                    "faIcon": "fa-brands fa-python",
                     "faIconColors": {
-                        "bg": "#007396",
-                        "fill": "#EEE"
+                        "bg": "#1E293B",
+                        "fill": "#FFD43B"
                     },
                     "date": {
-                        "year": 2022,
-                        "month": 5
+                        "year": 2024,
+                        "month": 7
                     },
                     "link": {
-                        "href": "https://www.oracle.com/",
+                        "href": "https://www.credly.com/earner/earned/badge/2b70f3c2-f2fa-45b0-80c0-a0dcdb9692ab",
                         "tooltipString": "see_certification"
                     },
                     "locales": {
                         "en": {
-                            "title": "{{Oracle}}",
-                            "text": "Certified Java Developer"
+                            "title": "{{Python}}",
+                            "text": "Python Essentials 1"
                         },
                         "es": {
-                            "text": "Desarrollador Java Certificado"
+                            "title": "{{Python}}",
+                            "text": "Fundamentos de Python 1"
                         }
                     }
                 },
                 {
                     "id": 4,
-                    "img": "",
-                    "faIcon": "fa-solid fa-database",
+                    "img": null,
+                    "faIcon": "fa-brands fa-python",
                     "faIconColors": {
-                        "bg": "#47A248",
-                        "fill": "#EEE"
+                        "bg": "#1E293B",
+                        "fill": "#FFD43B"
                     },
                     "date": {
-                        "year": 2023,
-                        "month": 8
+                        "year": 2024,
+                        "month": 7
                     },
                     "link": {
-                        "href": "https://www.mongodb.com/",
+                        "href": "https://www.credly.com/earner/earned/badge/51f06294-53a0-44e8-a3bf-2a05f784c992",
                         "tooltipString": "see_certification"
                     },
                     "locales": {
                         "en": {
-                            "title": "{{MongoDB}} University",
-                            "text": "MongoDB Certified Developer"
+                            "title": "{{Python}}",
+                            "text": "Python Essentials 2"
                         },
                         "es": {
-                            "text": "Desarrollador Certificado de MongoDB"
+                            "title": "{{Python}}",
+                            "text": "Fundamentos de Python 2"
                         }
                     }
                 }
@@ -158,177 +162,29 @@
                 {
                     "id": 1,
                     "date": {
-                        "year": 2019,
-                        "month": 9
-                    },
-                    "preview": {
-                        "links": [
-                            {
-                                "href": "https://mag.wcoomd.org/uploads/2018/05/blank.pdf",
-                                "tooltipString": "read",
-                                "faIcon": "fa-solid fa-file-pdf"
-                            }
-                        ],
-                        "screenshots": [],
-                        "screenshotsAspectRatio": "",
-                        "youtubeVideo": ""
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "{{Best Graduation Project}} – Backend Optimization",
-                            "province": "Massachusetts",
-                            "country": "US",
-                            "institution": "MIT",
-                            "text": "Awarded for outstanding performance in optimizing backend systems during my final year project where I improved the efficiency of data processing by 30%. I have also received a certificate of recognition for this achievement."
-                        },
-                        "es": {
-                            "title": "{{Mejor Proyecto de Fin de Carrera}} – Optimización Backend",
-                            "province": "Massachusetts",
-                            "country": "EE.UU.",
-                            "institution": "MIT",
-                            "text": "Premiado por un rendimiento excepcional en la optimización de sistemas backend durante mi proyecto de fin de carrera, donde mejoré la eficiencia del procesamiento de datos en un 30%. También he recibido un certificado de reconocimiento por este logro."
-                        }
-                    }
-                },
-                {
-                    "id": 2,
-                    "date": {
-                        "year": 2020,
+                        "year": 2026,
                         "month": 5
                     },
                     "preview": {
-                        "links": [
-                            {
-                                "href": "https://www.linuxfoundation.org/",
-                                "tooltipString": "open_website",
-                                "faIcon": "fa-brands fa-linux"
-                            }
-                        ],
+                        "links": [],
                         "screenshots": [],
                         "screenshotsAspectRatio": "",
                         "youtubeVideo": ""
                     },
                     "locales": {
                         "en": {
-                            "title": "{{Top Contributor}} – Open Source Linux Foundation Project",
-                            "province": "",
-                            "country": "",
-                            "institution": "Linux Foundation",
-                            "text": "Recognized as a top contributor for my significant contributions to an open source project under the Linux Foundation, where I implemented key features and resolved critical bugs, enhancing the project's stability and performance. My contributions involved: ",
-                            "list": [
-                                "Implementing a new feature that improved user experience by 25%",
-                                "Resolving over 50 critical bugs that enhanced system reliability",
-                                "Contributing to the documentation and community support"
-                            ]
+                            "title": "{{Ecobot}} – INNOVATEC 2026",
+                            "province": "Hidalgo",
+                            "country": "Mexico",
+                            "institution": "Instituto Tecnológico de Pachuca",
+                            "text": "Participated in the local stage of INNOVATEC 2026 with Ecobot, a project focused on the classification of solid waste using artificial intelligence and computer vision. The project received a favorable result, representing an important achievement in my academic and technological development."
                         },
                         "es": {
-                            "title": "{{Contribuyente Destacado}} – Proyecto de Código Abierto de la Fundación Linux",
-                            "province": "",
-                            "country": "",
-                            "institution": "Fundación Linux",
-                            "text": "Reconocido como un contribuyente destacado por mis contribuciones significativas a un proyecto de código abierto bajo la Fundación Linux, donde implementé características clave y resolví errores críticos, mejorando la estabilidad y el rendimiento del proyecto. Mis contribuciones incluyeron: ",
-                            "list": [
-                                "Implementación de una nueva característica que mejoró la experiencia del usuario en un 25%",
-                                "Resolución de más de 50 errores críticos que mejoraron la fiabilidad del sistema",
-                                "Contribución a la documentación y soporte comunitario"
-                            ]
-                        }
-                    }
-                },
-                {
-                    "id": 3,
-                    "date": {
-                        "year": 2022,
-                        "month": 11
-                    },
-                    "preview": {
-                        "links": [
-                            {
-                                "href": "https://medium.com",
-                                "tooltipString": "open_website",
-                                "faIcon": "fa-brands fa-medium"
-                            },
-                            {
-                                "href": "https://www.ieee.org/",
-                                "tooltipString": "open_website",
-                                "faIcon": "fa-solid fa-award"
-                            },
-                            {
-                                "href": "https://www.acm.org/",
-                                "tooltipString": "open_website",
-                                "faIcon": "fa-solid fa-trophy"
-                            }
-                        ],
-                        "screenshots": [],
-                        "screenshotsAspectRatio": "",
-                        "youtubeVideo": ""
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "{{Best Paper}} – International Summit",
-                            "province": "Beijing",
-                            "country": "China",
-                            "institution": "IEEE",
-                            "text": "Awarded for my research paper on software optimization techniques, which was presented at the International Conference on Software Engineering. The paper received positive feedback from industry experts and was published in the conference proceedings."
-                        },
-                        "es": {
-                            "title": "{{Mejor Artículo}} – Cumbre Internacional",
-                            "province": "Pekín",
-                            "country": "China",
-                            "institution": "IEEE",
-                            "text": "Premiado por mi artículo de investigación sobre técnicas de optimización de software, que fue presentado en la Conferencia Internacional sobre Ingeniería de Software. El artículo recibió comentarios positivos de expertos de la industria y fue publicado en las actas de la conferencia."
-                        }
-                    }
-                },
-                {
-                    "id": 4,
-                    "date": {
-                        "year": 2024,
-                        "month": 6
-                    },
-                    "preview": {
-                        "links": [
-                            {
-                                "href": "https://medium.com",
-                                "tooltipString": "open_website",
-                                "faIcon": "fa-brands fa-medium"
-                            }
-                        ],
-                        "screenshots": [
-                            "images/pictures/screenshot-demo-square-1.jpg",
-                            "images/pictures/screenshot-demo-square-2.jpg",
-                            "images/pictures/screenshot-demo-square-3.jpg",
-                            "images/pictures/screenshot-demo-square-4.jpg",
-                            "images/pictures/screenshot-demo-square-5.jpg",
-                            "images/pictures/screenshot-demo-square-6.jpg"
-                        ],
-                        "screenshotsAspectRatio": "1:1",
-                        "youtubeVideo": "https://www.youtube.com/watch?v=RGTfS-48Gf0"
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "{{Best Innovator}} – Tech Innovation Summit",
-                            "province": "Rio de Janeiro",
-                            "country": "Brazil",
-                            "institution": "Tech Innovators Brazil",
-                            "text": "Recognized as the [[best innovator]] for my groundbreaking work in developing a new software tool that significantly improved data analysis processes. The tool was adopted by several leading companies in the industry, and I received a certificate of recognition for my contributions. My tool featured the following innovations: ",
-                            "list": [
-                                "Real-time data processing capabilities",
-                                "User-friendly interface that reduced training time by 50%",
-                                "Integration with popular data visualization tools"
-                            ]
-                        },
-                        "es": {
-                            "title": "{{Mejor Innovador}} – Cumbre de Innovación Tecnológica",
-                            "province": "Río de Janeiro",
-                            "country": "Brasil",
-                            "institution": "Innovadores Tecnológicos Brasil",
-                            "text": "Reconocido como el [[mejor innovador]] por mi trabajo innovador en el desarrollo de una nueva herramienta de software que mejoró significativamente los procesos de análisis de datos. La herramienta fue adoptada por varias empresas líderes en la industria, y recibí un certificado de reconocimiento por mis contribuciones. Mi herramienta presentó las siguientes innovaciones: ",
-                            "list": [
-                                "Capacidades de procesamiento de datos en tiempo real",
-                                "Interfaz fácil de usar que redujo el tiempo de capacitación en un 50%",
-                                "Integración con herramientas populares de visualización de datos"
-                            ]
+                            "title": "{{Ecobot}} – INNOVATEC 2026",
+                            "province": "Hidalgo",
+                            "country": "México",
+                            "institution": "Instituto Tecnológico de Pachuca",
+                            "text": "Participé en la etapa local de INNOVATEC 2026 con Ecobot, un proyecto enfocado en la clasificación de residuos sólidos mediante inteligencia artificial y visión por computadora. El proyecto obtuvo un resultado favorable, representando un logro importante en mi desarrollo académico y tecnológico."
                         }
                     }
                 }

@@ -2,7 +2,7 @@ import "./OptionPickerButton.scss"
 import React, {useEffect, useState} from 'react'
 import {Dropdown} from "react-bootstrap"
 
-function OptionPickerButton({ mode, options, selectedOptionId, onOptionSelected, tooltipLabel, showSelectedOptionOnDropdown = false }) {
+function OptionPickerButton({ mode, options, selectedOptionId, onOptionSelected, tooltipLabel, showSelectedOptionOnDropdown = false, hintAnimation = false }) {
     const defaultOption = {
         id: "default",
         faIcon: "fa-solid fa-circle"
@@ -18,10 +18,6 @@ function OptionPickerButton({ mode, options, selectedOptionId, onOptionSelected,
 
     const buttonBehaviorEnabled = mode === OptionPickerButton.Modes.MODE_BUTTON ||
         (mode === OptionPickerButton.Modes.MODE_AUTO && options.length <= 2)
-
-    const caretIcon = !buttonBehaviorEnabled && selectedOption.img ?
-        `fa-solid fa-caret-down` :
-        null
 
     const _onToggleClicked = () => {
         if(!buttonBehaviorEnabled)
@@ -45,7 +41,7 @@ function OptionPickerButton({ mode, options, selectedOptionId, onOptionSelected,
         <div className={`btn-option-picker`}>
             <Dropdown>
                 <OptionPickerButtonToggle option={selectedOption}
-                                          caretIcon={caretIcon}
+                                          hintAnimation={hintAnimation && !buttonBehaviorEnabled}
                                           onClick={_onToggleClicked}
                                           tooltipLabel={tooltipLabel}/>
 
@@ -59,18 +55,14 @@ function OptionPickerButton({ mode, options, selectedOptionId, onOptionSelected,
     )
 }
 
-function OptionPickerButtonToggle({ option, caretIcon, onClick, tooltipLabel }) {
+function OptionPickerButtonToggle({ option, hintAnimation, onClick, tooltipLabel }) {
     return (
         <Dropdown.Toggle variant={`transparent`}
-                         className={`btn-option-picker-toggle`}
+                         className={`btn-option-picker-toggle ${hintAnimation ? `btn-option-picker-toggle-hint` : ``}`}
                          onClickCapture={onClick}
                          data-tooltip={tooltipLabel}>
             <OptionPickerButtonPickerIcon   option={option}
                                             size={2}/>
-
-            {caretIcon && (
-                <i className={`fa-caret-icon ${caretIcon}`}/>
-            )}
         </Dropdown.Toggle>
     )
 }

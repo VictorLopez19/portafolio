@@ -7,14 +7,20 @@
     },
     "preloaderSettings": {
         "enabled": true,
-        "title": "",
+        "title": "<strong>Victor</strong> López",
         "subtitle": ""
+    },
+    "musicSettings": {
+        "enabled": true,
+        "audioUrl": "audio/background-music.mp3",
+        "volume": 0.3,
+        "autoplayOnFirstInteraction": false
     },
     "templateSettings": {
         "animatedCursorEnabled": true,
         "backgroundStyle": "animated",
         "defaultLanguageId": "es",
-        "defaultThemeId": "dark",
+        "defaultThemeId": "light",
         "fullscreenEnabled": true,
         "showSpinnerOnThemeChange": true
     },
@@ -32,7 +38,7 @@
     ],
     "supportedThemes": [
         {
-            "id": "dark",
+            "id": "light",
             "icon": "fa-solid fa-moon",
             "dark": true,
             "locales": {
@@ -45,7 +51,7 @@
             }
         },
         {
-            "id": "light",
+            "id": "dark",
             "icon": "fa-solid fa-sun",
             "dark": false,
             "locales": {

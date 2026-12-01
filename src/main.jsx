@@ -11,6 +11,7 @@ import ThemeProvider from "/src/providers/ThemeProvider.jsx"
 import LocationProvider from "/src/providers/LocationProvider.jsx"
 import FeedbacksProvider from "/src/providers/FeedbacksProvider.jsx"
 import InputProvider from "/src/providers/InputProvider.jsx"
+import MusicProvider from "/src/providers/MusicProvider.jsx"
 import NavigationProvider from "/src/providers/NavigationProvider.jsx"
 import Portfolio from "/src/components/Portfolio.jsx"
 
@@ -92,7 +93,8 @@ const AppEssentialsWrapper = ({children}) => {
     return (
         <StrictMode>
             {settings && (
-                <Preloader preloaderSettings={settings["preloaderSettings"]}>
+                <Preloader preloaderSettings={settings["preloaderSettings"]}
+                           defaultThemeId={settings["templateSettings"].defaultThemeId}>
                     <DataProvider settings={settings}>
                         {children}
                     </DataProvider>
@@ -122,6 +124,7 @@ const AppCapabilitiesWrapper = ({ children }) => {
     const supportedThemes = appSettings["supportedThemes"]
     const defaultLanguageId = appSettings["templateSettings"].defaultLanguageId
     const defaultThemeId = appSettings["templateSettings"].defaultThemeId
+    const musicSettings = appSettings["musicSettings"]
     const animatedCursorEnabled = appSettings["templateSettings"].animatedCursorEnabled
     const showSpinnerOnThemeChange = appSettings["templateSettings"].showSpinnerOnThemeChange
 
@@ -132,20 +135,22 @@ const AppCapabilitiesWrapper = ({ children }) => {
                           selectedThemeId={selectedThemeId}>
             <ViewportProvider>
                 <InputProvider>
-                    <FeedbacksProvider canHaveAnimatedCursor={animatedCursorEnabled}>
-                        <ThemeProvider supportedThemes={supportedThemes}
-                                       defaultThemeId={defaultThemeId}
-                                       showSpinnerOnThemeChange={showSpinnerOnThemeChange}
-                                       onThemeChanged={setSelectedThemeId}>
-                            <LocationProvider sections={appSections}
-                                              categories={appCategories}>
-                                <NavigationProvider sections={appSections}
-                                                    categories={appCategories}>
-                                    {children}
-                                </NavigationProvider>
-                            </LocationProvider>
-                        </ThemeProvider>
-                    </FeedbacksProvider>
+                    <MusicProvider musicSettings={musicSettings}>
+                        <FeedbacksProvider canHaveAnimatedCursor={animatedCursorEnabled}>
+                            <ThemeProvider supportedThemes={supportedThemes}
+                                           defaultThemeId={defaultThemeId}
+                                           showSpinnerOnThemeChange={showSpinnerOnThemeChange}
+                                           onThemeChanged={setSelectedThemeId}>
+                                <LocationProvider sections={appSections}
+                                                  categories={appCategories}>
+                                    <NavigationProvider sections={appSections}
+                                                        categories={appCategories}>
+                                        {children}
+                                    </NavigationProvider>
+                                </LocationProvider>
+                            </ThemeProvider>
+                        </FeedbacksProvider>
+                    </MusicProvider>
                 </InputProvider>
             </ViewportProvider>
         </LanguageProvider>

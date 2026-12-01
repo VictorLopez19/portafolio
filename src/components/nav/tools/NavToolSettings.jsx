@@ -5,6 +5,7 @@ import {useTheme} from "/src/providers/ThemeProvider.jsx"
 import {useFeedbacks} from "/src/providers/FeedbacksProvider.jsx"
 import {useData} from "/src/providers/DataProvider.jsx"
 import {useUtils} from "/src/hooks/utils.js"
+import {useMusic} from "/src/providers/MusicProvider.jsx"
 
 function NavToolSettings({ options }) {
     const theme = useTheme()
@@ -12,6 +13,7 @@ function NavToolSettings({ options }) {
     const language = useLanguage()
     const data = useData()
     const utils = useUtils()
+    const music = useMusic()
 
     const displayOptions = [{
         id: "options",
@@ -26,6 +28,14 @@ function NavToolSettings({ options }) {
             id: NavToolSettings.Options.THEME,
             faIcon: selectedTheme.icon,
             label: language.getString("change_theme")
+        })
+    }
+
+    if(options.includes(NavToolSettings.Options.MUSIC)) {
+        displayOptions.push({
+            id: NavToolSettings.Options.MUSIC,
+            faIcon: music.isPlaying ? "fa-solid fa-volume-xmark" : "fa-solid fa-volume-high",
+            label: language.getString(music.isPlaying ? "pause_music" : "play_music")
         })
     }
 
@@ -53,6 +63,10 @@ function NavToolSettings({ options }) {
                 theme.toggle()
                 break
 
+            case NavToolSettings.Options.MUSIC:
+                music.toggle()
+                break
+
             case NavToolSettings.Options.CURSOR:
                 feedbacks.toggleAnimatedCursorActive(true)
                 break
@@ -77,6 +91,7 @@ function NavToolSettings({ options }) {
 NavToolSettings.Options = {
     CURSOR: "cursor",
     DOWNLOAD_RESUME: "download_resume",
+    MUSIC: "music",
     THEME: "theme"
 }
 

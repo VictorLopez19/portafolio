@@ -225,7 +225,7 @@ function ArticleContactFormContentFields({ onInput, didSubmit }) {
                            type={`text`}
                            model={name}
                            setModel={setName}
-                           faIconPrefix={`fa-solid fa-signature`}
+                           faIconPrefix={`fa-solid fa-user`}
                            placeholder={language.getString("name")}
                            className={textClass}
                            required={true}/>

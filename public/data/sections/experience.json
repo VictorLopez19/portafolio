@@ -27,183 +27,54 @@
             "items": [
                 {
                     "id": 1,
-                    "img": "images/pictures/timeline-place-sapphire-studio.png",
-                    "faIcon": "",
-                    "faIconColors": {
-                        "bg": "",
-                        "fill": ""
-                    },
-                    "dateStart": {
-                        "year": 2016,
-                        "month": 3
-                    },
-                    "dateEnd": {
-                        "year": 2018,
-                        "month": 6
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "{{Backend}} Developer",
-                            "province": "Toronto",
-                            "country": "Canada",
-                            "institution": "Sapphire Studio",
-                            "text": "Developed and maintained [[scalable backend systems]] for various clients, optimizing database performance and implementing RESTful APIs to improve application functionality.",
-                            "list": [],
-                            "tags": [
-                                "PHP8.0",
-                                "MySQL",
-                                "Laravel"
-                            ]
-                        },
-                        "es": {
-                            "title": "Desarrollador {{Backend}}",
-                            "province": "Toronto",
-                            "country": "Canadá",
-                            "institution": "Sapphire Studio",
-                            "text": "Desarrollé y mantuve [[sistemas backend escalables]] para varios clientes, optimizando el rendimiento de bases de datos e implementando APIs RESTful para mejorar la funcionalidad de las aplicaciones.",
-                            "list": [],
-                            "tags": []
-                        }
-                    }
-                },
-                {
-                    "id": 2,
-                    "img": "images/pictures/timeline-place-coursera.png",
-                    "faIcon": "",
-                    "faIconColors": {
-                        "bg": "",
-                        "fill": ""
-                    },
-                    "dateStart": {
-                        "year": 2018,
-                        "month": 6
-                    },
-                    "dateEnd": {
-                        "year": 2020,
-                        "month": 12
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "{{Full-Stack}} Engineer",
-                            "province": "",
-                            "country": "Remote",
-                            "institution": "Coursera",
-                            "text": "Worked on enhancing the Coursera website by implementing new features and improving user experience, utilizing both frontend and backend technologies to ensure seamless functionality.",
-                            "list": [],
-                            "tags": [
-                                "Svelte",
-                                "NodeJS",
-                                "Laravel",
-                                "REST APIs",
-                                "Docker"
-                            ]
-                        },
-                        "es": {
-                            "title": "Ingeniero {{Full-Stack}}",
-                            "province": "",
-                            "country": "Remoto",
-                            "institution": "Coursera",
-                            "text": "Trabajé en la mejora del sitio web de Coursera implementando nuevas funciones y optimizando la experiencia del usuario, utilizando tecnologías tanto de frontend como de backend para garantizar una funcionalidad fluida.",
-                            "list": [],
-                            "tags": []
-                        }
-                    }
-                },
-                {
-                    "id": 3,
-                    "img": "images/pictures/timeline-place-adobe.png",
-                    "faIcon": "",
-                    "faIconColors": {
-                        "bg": "",
-                        "fill": ""
-                    },
-                    "dateStart": {
-                        "year": 2020,
-                        "month": 12
-                    },
-                    "dateEnd": {
-                        "year": 2022,
-                        "month": 11
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "{{Backend}} Engineer",
-                            "province": "New York",
-                            "country": "US",
-                            "institution": "Adobe Inc",
-                            "text": "Contributed to the development of robust backend systems for Adobe Creative Cloud, integrating third-party services and improving data processing efficiency through cloud functions.",
-                            "list": [],
-                            "tags": [
-                                "JavaScript",
-                                "Flutter",
-                                "MongoDB",
-                                "CodeIgniter",
-                                "Kubernetes"
-                            ]
-                        },
-                        "es": {
-                            "title": "Ingeniero {{Backend}}",
-                            "province": "Nueva York",
-                            "country": "EE. UU.",
-                            "institution": "Adobe Inc",
-                            "text": "Contribuí al desarrollo de sistemas backend robustos para Adobe Creative Cloud, integrando servicios de terceros y mejorando la eficiencia del procesamiento de datos mediante funciones en la nube.",
-                            "list": [],
-                            "tags": []
-                        }
-                    }
-                },
-                {
-                    "id": 4,
                     "img": "",
-                    "faIcon": "fa-brands fa-apple",
-                    "faIconColors": {
-                        "bg": "#111",
-                        "fill": "#EEE"
-                    },
+                    "faIcon": "fa-solid fa-screwdriver-wrench",
                     "dateStart": {
-                        "year": 2022,
+                        "year": 2025,
                         "month": 12
                     },
                     "dateEnd": {
-                        "now": true
+                        "year": 2026,
+                        "month": 6
                     },
                     "locales": {
                         "en": {
-                            "title": "{{Senior Backend}} Developer",
-                            "province": "California",
-                            "country": "US",
-                            "institution": "Apple Inc",
-                            "text": "Leading a team of developers to design and implement backend solutions for Apple's services, with a focus on:",
+                            "title": "{{IT Support}} & Software Development",
+                            "province": "Hidalgo",
+                            "country": "Mexico",
+                            "institution": "Vicente Guerrero Elementary School",
+                            "text": "Participated in the School Technology Maintenance Program as part of my social service at Instituto Tecnológico de Pachuca, contributing to the maintenance of technological equipment and the improvement of the school's administrative processes.",
                             "list": [
-                                "Security",
-                                "Scalability to handle millions of users globally",
-                                "Developing RESTful APIs",
-                                "Optimizing database performance with PostgreSQL",
-                                "Building services with Swift, PHP, and GraphQL"
+                                "Performed preventive maintenance and troubleshooting on computer equipment.",
+                                "Configured computers, installed software, and verified network connectivity.",
+                                "Supported the maintenance and configuration of the school's Wi-Fi network.",
+                                "Collaborated in developing a system to register and manage the school's financial income."
                             ],
                             "tags": [
-                                "JavaScript",
-                                "React",
-                                "NodeJS",
-                                "PHP",
-                                "REST APIs",
-                                "Docker"
+                                "Technical Support",
+                                "Computer Networking",
+                                "Software Development",
+                                "Income Management"
                             ]
                         },
                         "es": {
-                            "title": "Desarrollador {{Senior Backend}}",
-                            "province": "California",
-                            "country": "EE. UU.",
-                            "institution": "Apple Inc",
-                            "text": "Liderando un equipo de desarrolladores para diseñar e implementar soluciones backend para los servicios de Apple, con enfoque en:",
+                            "title": "{{Soporte Técnico}} y Desarrollo de Software",
+                            "province": "Hidalgo",
+                            "country": "México",
+                            "institution": "Escuela Primaria Vicente Guerrero",
+                            "text": "Participé en el Programa Escolar de Mantenimiento Tecnológico como parte de mi servicio social del Instituto Tecnológico de Pachuca, contribuyendo al mantenimiento de los equipos tecnológicos y a la mejora de los procesos administrativos de la escuela.",
                             "list": [
-                                "Seguridad",
-                                "Escalabilidad para manejar millones de usuarios a nivel global",
-                                "Desarrollo de APIs RESTful",
-                                "Optimización del rendimiento de bases de datos con PostgreSQL",
-                                "Creación de servicios con Swift, PHP y GraphQL"
+                                "Realicé mantenimiento preventivo y solución de problemas en equipos de cómputo.",
+                                "Configuré computadoras, instalé software y verifiqué la conectividad de red.",
+                                "Apoyé en el mantenimiento y configuración de la red Wi-Fi escolar.",
+                                "Colaboré en el desarrollo de un sistema para registrar y controlar los ingresos económicos de la escuela."
                             ],
-                            "tags": []
+                            "tags": [
+                                "Soporte Técnico",
+                                "Redes Informáticas",
+                                "Desarrollo de Software",
+                                "Gestión de Ingresos"
+                            ]
                         }
                     }
                 }

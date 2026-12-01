@@ -61,7 +61,9 @@
             "subject": "Subject",
             "toggle_sidebar": "Toggle sidebar",
             "watch_video": "Watch Video",
-            "yes": "Yes"
+            "yes": "Yes",
+            "play_music": "Play background music",
+            "pause_music": "Pause background music"
         },
         "es": {
             "about_video": "Acerca del video",
@@ -124,7 +126,9 @@
             "subject": "Asunto",
             "toggle_sidebar": "Alternar barra lateral",
             "watch_video": "Ver video",
-            "yes": "Sí"
+            "yes": "Sí",
+            "play_music": "Reproducir música de fondo",
+            "pause_music": "Pausar música de fondo"
         }
     }
 }

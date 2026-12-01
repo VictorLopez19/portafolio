@@ -20,9 +20,9 @@
             "id": 1,
             "component": "ArticleContactForm",
             "settings": {
-                "email_js_public_key": "tzObcsmOwHvPy6Rhp",
-                "email_js_service_id": "service_4h8g7vb",
-                "email_js_template_id": "template_react"
+                "email_js_public_key": "VdG1z8GJuemhsKuLb",
+                "email_js_service_id": "service_lr4c7fh",
+                "email_js_template_id": "template_3kz1p1p"
             },
             "locales": {
                 "en": {
@@ -58,117 +58,88 @@
             "items": [
                 {
                     "id": 1,
-                    "faIcon": "fa-solid fa-phone",
-                    "faIconColors": {
-                        "bg": "",
-                        "fill": ""
-                    },
-                    "label": "+1 (123) 456-7890",
-                    "link": {
-                        "href": "tel:11234567890",
-                        "tooltipString": "call_me"
-                    },
-                    "copyToClipboardButton": true,
-                    "locales": {
-                        "en": {
-                            "title": "Phone"
-                        },
-                        "es": {
-                            "title": "Teléfono"
-                        }
-                    }
-                },
-                {
-                    "id": 2,
                     "faIcon": "fa-solid fa-envelope",
                     "faIconColors": {
                         "bg": "",
                         "fill": ""
                     },
-                    "label": "mark.choi@email.com",
+                    "label": "lopez.cvictor222.1922@gmail.com",
                     "link": {
-                        "href": "mailto:mark.choi@email.com",
+                        "href": "mailto:lopez.cvictor222.1922@gmail.com",
                         "tooltipString": "email_me"
                     },
                     "copyToClipboardButton": true,
                     "locales": {
                         "en": {
-                            "title": "E-mail"
+                            "title": "E-Mail"
+                        },
+                        "es": {
+                            "title": "E-Mail"
                         }
                     }
                 },
                 {
-                    "id": 3,
+                    "id": 2,
                     "faIcon": "fa-brands fa-linkedin",
                     "faIconColors": {
                         "bg": "",
                         "fill": ""
                     },
-                    "label": "@markchoi",
+                    "label": "@victorLopez19",
                     "link": {
-                        "href": "https://linkedin.com/in/",
+                        "href": "https://www.linkedin.com/in/victorlopez19",
                         "tooltipString": "open_website"
                     },
                     "copyToClipboardButton": false,
                     "locales": {
                         "en": {
                             "title": "LinkedIn"
+                        }, 
+                        "es": {
+                            "title": "LinkedIn"
                         }
                     }
                 },
                 {
-                    "id": 4,
-                    "faIcon": "fa-brands fa-facebook",
-                    "faIconColors": {
-                        "bg": "",
-                        "fill": ""
-                    },
-                    "label": "Mark Choi",
-                    "link": {
-                        "href": "https://facebook.com/profiles/mark.choi.855/default",
-                        "tooltipString": "open_website"
-                    },
-                    "copyToClipboardButton": false,
-                    "locales": {
-                        "en": {
-                            "title": "Facebook"
-                        }
-                    }
-                },
-                {
-                    "id": 5,
+                    "id": 3,
                     "faIcon": "fa-brands fa-instagram",
                     "faIconColors": {
                         "bg": "",
                         "fill": ""
                     },
-                    "label": "@codingmark",
+                    "label": "@victor_lopez.19",
                     "link": {
-                        "href": "https://instagram.com/",
+                        "href": "https://www.instagram.com/victor_lopez.19",
                         "tooltipString": "open_website"
                     },
                     "copyToClipboardButton": false,
                     "locales": {
                         "en": {
                             "title": "Instagram"
+                        },
+                        "es": {
+                            "title": "Instagram"
                         }
                     }
                 },
                 {
-                    "id": 6,
+                    "id": 4,
                     "faIcon": "fa-brands fa-tiktok",
                     "faIconColors": {
                         "bg": "",
                         "fill": ""
                     },
-                    "label": "@markchoi",
+                    "label": "@lopez_victor19",
                     "link": {
-                        "href": "https://tiktok.com/@markchoi",
+                        "href": "https://www.tiktok.com/@lopez_victor19",
                         "tooltipString": "open_website"
                     },
                     "copyToClipboardButton": false,
                     "locales": {
                         "en": {
+                            "title": "TikTok"
+                        },
+                        "es": {
                             "title": "TikTok"
                         }
                     }

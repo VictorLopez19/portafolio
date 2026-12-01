@@ -28,59 +28,24 @@
                 {
                     "id": 1,
                     "img": null,
-                    "faIcon": "fa-solid fa-tablet-screen-button",
+                    "faIcon": "fa-solid fa-code",
                     "faIconColors": {
                         "bg": "",
                         "fill": ""
                     },
                     "locales": {
                         "en": {
-                            "title": "03",
-                            "text": "Apps Published"
+                            "title": "05",
+                            "text": "Programming Languages"
                         },
                         "es": {
-                            "text": "Aplicaciones Publicadas"
+                            "title": "05",
+                            "text": "Lenguajes de Programación"
                         }
                     }
                 },
                 {
                     "id": 2,
-                    "img": null,
-                    "faIcon": "fa-solid fa-star",
-                    "faIconColors": {
-                        "bg": "",
-                        "fill": ""
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "100+",
-                            "text": "Stars on GitHub"
-                        },
-                        "es": {
-                            "text": "Estrellas en GitHub"
-                        }
-                    }
-                },
-                {
-                    "id": 3,
-                    "img": null,
-                    "faIcon": "fa-solid fa-globe",
-                    "faIconColors": {
-                        "bg": "",
-                        "fill": ""
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "12",
-                            "text": "Countries visited"
-                        },
-                        "es": {
-                            "text": "Países Visitados"
-                        }
-                    }
-                },
-                {
-                    "id": 4,
                     "img": null,
                     "faIcon": "fa-solid fa-diagram-project",
                     "faIconColors": {
@@ -89,11 +54,12 @@
                     },
                     "locales": {
                         "en": {
-                            "title": "07",
-                            "text": "Open-source projects"
+                            "title": "05+",
+                            "text": "Developed Projects"
                         },
                         "es": {
-                            "text": "Proyectos de Código Abierto"
+                            "title": "05+",
+                            "text": "Proyectos Desarrollados"
                         }
                     }
                 },
@@ -107,10 +73,11 @@
                     },
                     "locales": {
                         "en": {
-                            "title": "20,000",
+                            "title": "5,000",
                             "text": "Coffees consumed"
                         },
                         "es": {
+                            "title": "5,000",
                             "text": "Cafés Consumidos"
                         }
                     }
@@ -125,10 +92,11 @@
                     },
                     "locales": {
                         "en": {
-                            "title": "1,000,000+",
+                            "title": "100,000+",
                             "text": "Lines of code"
                         },
                         "es": {
+                            "title": "100,000+",
                             "text": "Líneas de código"
                         }
                     }
@@ -174,8 +142,8 @@
                 {
                     "id": 1,
                     "date": {
-                        "year": 2022,
-                        "month": 9
+                        "year": 2026,
+                        "month": 10
                     },
                     "preview": {
                         "links": [],
@@ -185,99 +153,103 @@
                     },
                     "locales": {
                         "en": {
-                            "title": "Relocating to {{California!}}",
-                            "province": "Ontario",
-                            "country": "Canada",
+                            "title": "Exploring Innovation at {{CORE Congress 2026}}",
+                            "province": "Mexico City",
+                            "country": "Mexico",
                             "institution": "",
-                            "text": "I’ve recently made the move to California, USA, to explore new opportunities, both professionally and personally. I’m looking forward to discovering what this vibrant state has to offer and embracing all the challenges and experiences that come with this new chapter in my life. Excited for what’s ahead! Stay tuned for updates on my journey and the adventures that await in the Golden State!"
+                            "text": "I attended CORE Congress 2026 in Mexico City, an experience that allowed me to expand my technological knowledge, discover emerging trends, and gain new perspectives on innovation and professional development."
                         },
                         "es": {
-                            "title": "Mudándome a {{California!}}",
-                            "province": "Ontario",
-                            "country": "Canadá",
+                            "title": "Explorando la innovación en el {{Congreso CORE 2026}}",
+                            "province": "Ciudad de México",
+                            "country": "México",
                             "institution": "",
-                            "text": "Recientemente me he mudado a California, EE.UU., para explorar nuevas oportunidades, tanto profesionales como personales. Estoy deseando descubrir lo que este vibrante estado tiene para ofrecer y abrazar todos los desafíos y experiencias que vienen con este nuevo capítulo de mi vida. ¡Emocionado por lo que está por venir! Mantente atento a las actualizaciones sobre mi viaje y las aventuras que me esperan en el Estado Dorado."
+                            "text": "Asistí al Congreso CORE 2026 en la Ciudad de México, una experiencia que me permitió ampliar mis conocimientos tecnológicos, conocer nuevas tendencias y obtener diferentes perspectivas sobre la innovación y el desarrollo profesional."
                         }
                     }
                 },
                 {
                     "id": 2,
                     "date": {
-                        "year": 2023,
-                        "month": 6
+                        "year": 2026,
+                        "month": 5
                     },
                     "preview": {
-                        "links": [
-                            {
-                                "href": "https://www.youtube.com/@jomakaze",
-                                "tooltipString": "open_website",
-                                "faIcon": "fa-solid fa-eye"
-                            }
-                        ],
-                        "screenshots": [],
-                        "screenshotsAspectRatio": "",
-                        "youtubeVideo": "https://www.youtube.com/watch?v=oFCy3vEIAQk"
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "Started my own {{Youtube Channel!}}",
-                            "province": "California",
-                            "country": "US",
-                            "institution": "",
-                            "text": "I’m thrilled to announce the launch of my own YouTube channel! 🎥✨ Join me on this exciting journey as I share my passion for technology, coding, and all things digital. From tutorials and tips to project showcases, I can’t wait to connect with you all through this platform. Don’t forget to subscribe and hit the notification bell to stay updated on my latest videos. Let’s embark on this adventure together!"
-                        },
-                        "es": {
-                            "title": "¡Comencé mi propio {{Canal de YouTube!}}",
-                            "province": "California",
-                            "country": "EE.UU.",
-                            "institution": "",
-                            "text": "¡Estoy emocionado de anunciar el lanzamiento de mi propio canal de YouTube! 🎥✨ Únete a mí en este emocionante viaje mientras comparto mi pasión por la tecnología, la programación y todo lo digital. Desde tutoriales y consejos hasta presentaciones de proyectos, no puedo esperar para conectar con todos ustedes a través de esta plataforma. No olvides suscribirte y activar la campana de notificaciones para estar al tanto de mis últimos videos. ¡Embarquémonos juntos en esta aventura!"
-                        }
-                    }
-                },
-                {
-                    "id": 3,
-                    "date": {
-                        "year": 2024,
-                        "month": 12
-                    },
-                    "preview": {
-                        "links": [
-                            {
-                                "href": "https://medium.com",
-                                "tooltipString": "open_website",
-                                "faIcon": "fa-brands fa-medium"
-                            }
-                        ],
+                        "links": [],
                         "screenshots": [],
                         "screenshotsAspectRatio": "",
                         "youtubeVideo": ""
                     },
                     "locales": {
                         "en": {
-                            "title": "Working on a new {{mobile project!}}",
-                            "province": "California",
-                            "country": "US",
-                            "institution": "",
-                            "text": "I’m excited to share that I’m currently working on a new mobile project! Some features of this project include:",
+                            "title": "Taking Innovation Further with {{Ecobot}} at INNOVATEC 2026",
+                            "province": "Pachuca de Soto",
+                            "country": "Mexico",
+                            "institution": "Instituto Tecnológico de Pachuca",
+                            "text": "I participated in the local stage of INNOVATEC 2026 with Ecobot, a technological project focused on solid waste classification using artificial intelligence. We achieved a favorable result, presenting our proposal and demonstrating its functionality.",
                             "list": [
-                                "Cross-platform compatibility with iOS and Android",
-                                "User-friendly interface with intuitive navigation",
-                                "Integration with popular APIs for enhanced functionality",
-                                "Real-time data synchronization for seamless user experience"
+                                "Development of a technological solution for solid waste classification",
+                                "Application of artificial intelligence for waste identification",
+                                "Presentation and demonstration of the Ecobot project",
+                                "Participation in the local innovation competition, achieving a favorable result"
                             ]
                         },
                         "es": {
-                            "title": "Trabajando en un nuevo {{proyecto móvil!}}",
-                            "province": "California",
-                            "country": "EE.UU.",
-                            "institution": "",
-                            "text": "Estoy emocionado de compartir que actualmente estoy trabajando en un nuevo proyecto móvil! Algunas características de este proyecto incluyen:",
+                            "title": "Impulsando la innovación con {{Ecobot}} en INNOVATEC 2026",
+                            "province": "Pachuca de Soto",
+                            "country": "México",
+                            "institution": "Instituto Tecnológico de Pachuca",
+                            "text": "Participé en la etapa local de INNOVATEC 2026 con Ecobot, un proyecto tecnológico enfocado en la clasificación de residuos sólidos mediante inteligencia artificial. Obtuvimos un resultado favorable, presentando nuestra propuesta y demostrando su funcionamiento.",
                             "list": [
-                                "Compatibilidad multiplataforma con iOS y Android",
-                                "Interfaz amigable con navegación intuitiva",
-                                "Integración con APIs populares para funcionalidad mejorada",
-                                "Sincronización de datos en tiempo real para una experiencia de usuario fluida"
+                                "Desarrollo de una solución tecnológica para la clasificación de residuos sólidos",
+                                "Aplicación de inteligencia artificial para la identificación de residuos",
+                                "Presentación y demostración del funcionamiento de Ecobot",
+                                "Participación en la competencia de innovación en su etapa local, obteniendo un resultado favorable"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "date": {
+                        "year": 2025,
+                        "month": 11
+                    },
+                    "preview": {
+                        "links": [],
+                        "screenshots": [],
+                        "screenshotsAspectRatio": "",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Building Network Infrastructure for {{Major Technology Events}}",
+                            "province": "Pachuca de Soto",
+                            "country": "Mexico",
+                            "institution": "Instituto Tecnológico de Pachuca",
+                            "text": "I was part of the Computer Center support team, working in the networking area alongside several colleagues. We collaborated on the installation and cabling of network infrastructure to provide connectivity for different academic and technological events.",
+                            "list": [
+                                "INNOVATEC 2025 – National Stage",
+                                "Hacktec",
+                                "Innobotica",
+                                "Certamen de Proyectos",
+                                "Installation and cabling of network infrastructure",
+                                "Network connectivity support and teamwork"
+                            ]
+                        },
+                        "es": {
+                            "title": "Conectando grandes eventos mediante {{infraestructura de redes}}",
+                            "province": "Pachuca de Soto",
+                            "country": "México",
+                            "institution": "Instituto Tecnológico de Pachuca",
+                            "text": "Formé parte del equipo de apoyo del Centro de Cómputo, en el área de redes, junto con varios compañeros. Colaboramos en la instalación y cableado de infraestructura de red para proporcionar conectividad en diferentes eventos académicos y tecnológicos.",
+                            "list": [
+                                "INNOVATEC 2025 – Etapa Nacional",
+                                "Hacktec",
+                                "Innobotica",
+                                "Certamen de Proyectos",
+                                "Instalación y cableado de infraestructura de red",
+                                "Apoyo en conectividad y trabajo colaborativo"
                             ]
                         }
                     }
@@ -286,7 +258,7 @@
                     "id": 4,
                     "date": {
                         "year": 2025,
-                        "month": 3
+                        "month": 10
                     },
                     "preview": {
                         "links": [],
@@ -296,35 +268,29 @@
                     },
                     "locales": {
                         "en": {
-                            "title": "Attending the {{Tech Conference 2025!}}",
-                            "province": "Tokyo",
-                            "country": "Japan",
-                            "institution": "Tech Innovators Inc.",
-                            "text": "I’m thrilled to announce that I’ll be attending the [[Tech Conference 2025]] in Tokyo, Japan! This event is a fantastic opportunity to connect with industry leaders, learn about the latest trends in technology, and share insights with fellow tech enthusiasts. I’m looking forward to engaging in discussions, attending workshops, and exploring innovative solutions that are shaping the future of our industry. If you’re attending the conference, let’s connect! I’d love to meet fellow developers and tech lovers. Stay tuned for updates and highlights from the event!"
+                            "title": "Discovering the World of {{Cybersecurity}} at Infosecurity 2025",
+                            "province": "Mexico City",
+                            "country": "Mexico",
+                            "institution": "",
+                            "text": "I attended Infosecurity Mexico 2025 in Mexico City, where I had the opportunity to explore topics related to cybersecurity, information protection, and current developments in digital security. This experience strengthened my interest in information security and the technologies dedicated to protecting digital environments."
                         },
                         "es": {
-                            "title": "Asistiendo a la {{Conferencia de Tecnología 2025!}}",
-                            "province": "Tokio",
-                            "country": "Japón",
-                            "institution": "Tech Innovators Inc.",
-                            "text": "¡Estoy emocionado de anunciar que asistiré a la [[Conferencia de Tecnología 2025]] en Tokio, Japón! Este evento es una oportunidad fantástica para conectar con líderes de la industria, aprender sobre las últimas tendencias en tecnología y compartir ideas con otros entusiastas de la tecnología. Estoy deseando participar en discusiones, asistir a talleres y explorar soluciones innovadoras que están dando forma al futuro de nuestra industria. Si vas a asistir a la conferencia, ¡conectemos! Me encantaría conocer a otros desarrolladores y amantes de la tecnología. ¡Mantente atento a las actualizaciones y momentos destacados del evento!"
+                            "title": "Adentrándome en el mundo de la {{ciberseguridad}} en Infosecurity 2025",
+                            "province": "Ciudad de México",
+                            "country": "México",
+                            "institution": "",
+                            "text": "Asistí al Congreso Infosecurity México 2025 en la Ciudad de México, donde tuve la oportunidad de conocer temas relacionados con la ciberseguridad, la protección de la información y los avances actuales en seguridad digital. Esta experiencia fortaleció mi interés por la seguridad informática y las tecnologías enfocadas en proteger los entornos digitales."
                         }
                     }
                 },
                 {
                     "id": 5,
                     "date": {
-                        "year": 2025,
-                        "month": 6
+                        "year": 2026,
+                        "month": 11
                     },
                     "preview": {
-                        "links": [
-                            {
-                                "href": "https://google.com",
-                                "tooltipString": "open_website",
-                                "faIcon": "fa-solid fa-link"
-                            }
-                        ],
+                        "links": [],
                         "screenshots": [],
                         "screenshotsAspectRatio": "",
                         "youtubeVideo": ""
@@ -332,10 +298,10 @@
                     "locales": {
                         "en": {
                             "title": "Launched my {{personal website!}}",
-                            "province": "California",
-                            "country": "US",
+                            "province": "Pachuca de Soto",
+                            "country": "México",
                             "institution": "",
-                            "text": "I’m excited to announce the launch of my [[personal website]]! 🎉 This platform is a space where I can share my projects, blog posts, and insights into the world of technology and development. It’s been a labor of love, and I can’t wait for you all to explore it. Here are some highlights of what you can find on the site:",
+                            "text": "I’m excited to announce the launch of my personal website! 🎉 This platform is a space where I can share my projects, blog posts, and insights into the world of technology and development. It’s been a labor of love, and I can’t wait for you all to explore it. Here are some highlights of what you can find on the site:",
                             "list": [
                                 "Portfolio showcasing my projects and contributions",
                                 "Blog with articles on technology, coding, and personal experiences",
@@ -345,10 +311,10 @@
                         },
                         "es": {
                             "title": "¡Lanzamiento de mi {{sitio web personal!}}",
-                            "province": "California",
-                            "country": "EE.UU.",
+                            "province": "Pachuca de Soto",
+                            "country": "México",
                             "institution": "",
-                            "text": "Estoy emocionado de anunciar el lanzamiento de mi [[sitio web personal]]! 🎉 Esta plataforma es un espacio donde puedo compartir mis proyectos, publicaciones de blog y reflexiones sobre el mundo de la tecnología y el desarrollo. Ha sido un trabajo de amor, y no puedo esperar a que todos lo exploren. Aquí hay algunos aspectos destacados de lo que puedes encontrar en el sitio:",
+                            "text": "Estoy emocionado de anunciar el lanzamiento de mi sitio web personal! 🎉 Esta plataforma es un espacio donde puedo compartir mis proyectos, publicaciones de blog y reflexiones sobre el mundo de la tecnología y el desarrollo. Ha sido un trabajo de amor, y no puedo esperar a que todos lo exploren. Aquí hay algunos aspectos destacados de lo que puedes encontrar en el sitio:",
                             "list": [
                                 "Portafolio que muestra mis proyectos y contribuciones",
                                 "Blog con artículos sobre tecnología, codificación y experiencias personales",

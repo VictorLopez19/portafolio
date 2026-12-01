@@ -42,7 +42,9 @@ function ArticleTimelineItems({ dataWrapper, selectedItemCategoryId }) {
                                      key={key}/>
             ))}
 
-            <ArticleTimelineTrailingItem itemWrapper={null}/>
+            {filteredItems.length > 0 && (
+                <ArticleTimelineTrailingItem itemWrapper={null}/>
+            )}
         </ul>
     )
 }

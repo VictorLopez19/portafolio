@@ -108,146 +108,77 @@
             "items": [
                 {
                     "id": 1,
-                    "faIcon": "fa-solid fa-video",
+                    "img": null,
+                    "faIcon": "fa-solid fa-futbol",
                     "faIconColors": {
                         "bg": "",
                         "fill": ""
                     },
-                    "label": null,
-                    "link": {
-                        "href": null,
-                        "tooltipString": null
-                    },
-                    "copyToClipboardButton": false,
                     "locales": {
                         "en": {
-                            "title": "{{AI}} video editing",
-                            "text": "Learning to use AI tools to enhance my videos."
+                            "title": "Passion for {{Football}}",
+                            "text": "I enjoy practicing football, staying active, and continuously improving my skills on the field."
                         },
                         "es": {
-                            "title": "Edición de video con {{AI}}",
-                            "text": "Aprendiendo a usar herramientas de IA para mejorar mis videos."
+                            "title": "Pasión por el {{Fútbol}}",
+                            "text": "Disfruto practicar fútbol, mantenerme activo y mejorar constantemente mis habilidades dentro del campo."
                         }
                     }
                 },
                 {
                     "id": 2,
-                    "faIcon": "fa-solid fa-palette",
+                    "img": null,
+                    "faIcon": "fa-solid fa-pen-ruler",
                     "faIconColors": {
                         "bg": "",
                         "fill": ""
                     },
-                    "label": null,
-                    "link": {
-                        "href": null,
-                        "tooltipString": null
-                    },
-                    "copyToClipboardButton": false,
                     "locales": {
                         "en": {
-                            "title": "{{Arts}} & Illustration",
-                            "text": "Practicing digital art and exploring new styles."
+                            "title": "Designing {{Digital Experiences}}",
+                            "text": "I am interested in UX design, exploring ways to create intuitive, accessible, and engaging digital experiences."
                         },
                         "es": {
-                            "title": "{{Arte}} y Ilustración",
-                            "text": "Practicando arte digital y explorando nuevos estilos."
+                            "title": "Diseñando {{Experiencias Digitales}}",
+                            "text": "Me interesa el diseño UX y explorar formas de crear experiencias digitales intuitivas, accesibles y atractivas."
                         }
                     }
                 },
                 {
                     "id": 3,
-                    "faIcon": "fa-solid fa-chart-line",
+                    "img": null,
+                    "faIcon": "fa-solid fa-video",
                     "faIconColors": {
                         "bg": "",
                         "fill": ""
                     },
-                    "label": null,
-                    "link": {
-                        "href": null,
-                        "tooltipString": null
-                    },
-                    "copyToClipboardButton": false,
                     "locales": {
                         "en": {
-                            "title": "{{Investing}} & Finance",
-                            "text": "Learning the basics of stocks and personal finance."
+                            "title": "Creativity in {{Motion}}",
+                            "text": "I enjoy video editing, experimenting with creative techniques, and bringing ideas to life through visual content."
                         },
                         "es": {
-                            "title": "{{Inversión}} y Finanzas",
-                            "text": "Aprendiendo los conceptos básicos de acciones y finanzas personales."
+                            "title": "Creatividad en {{Movimiento}}",
+                            "text": "Disfruto la edición de video, experimentar con técnicas creativas y dar vida a ideas mediante contenido visual."
                         }
                     }
                 },
                 {
                     "id": 4,
-                    "faIcon": "fa-solid fa-window-restore",
+                    "img": null,
+                    "faIcon": "fa-solid fa-graduation-cap",
                     "faIconColors": {
                         "bg": "",
                         "fill": ""
                     },
-                    "label": null,
-                    "link": {
-                        "href": null,
-                        "tooltipString": null
-                    },
-                    "copyToClipboardButton": false,
                     "locales": {
                         "en": {
-                            "title": "{{UX}} design",
-                            "text": "Studying user experience principles."
+                            "title": "Learning Without {{Limits}}",
+                            "text": "I enjoy discovering new technologies, strengthening my skills, and continuously expanding my knowledge."
                         },
                         "es": {
-                            "title": "Diseño {{UX}}",
-                            "text": "Estudiando los principios de la experiencia del usuario."
-                        }
-                    }
-                },
-                {
-                    "id": 5,
-                    "img": "",
-                    "faIcon": "fa-solid fa-camera-retro",
-                    "faIconColors": {
-                        "bg": "",
-                        "fill": ""
-                    },
-                    "label": null,
-                    "link": {
-                        "href": null,
-                        "tooltipString": null
-                    },
-                    "copyToClipboardButton": false,
-                    "locales": {
-                        "en": {
-                            "title": "{{Photography}} & Photoshop",
-                            "text": "Enhancing photos through creative editing techniques."
-                        },
-                        "es": {
-                            "title": "{{Fotografía}} y Photoshop",
-                            "text": "Mejorando fotos a través de técnicas creativas de edición."
-                        }
-                    }
-                },
-                {
-                    "id": 6,
-                    "faIcon": "fa-solid fa-drum-steelpan",
-                    "faIconColors": {
-                        "bg": "",
-                        "fill": ""
-                    },
-                    "label": null,
-                    "link": {
-                        "href": null,
-                        "tooltipString": null
-                    },
-                    "copyToClipboardButton": false,
-                    "locales": {
-                        "en": {
-                            "title": "Playing {{drums}}",
-                            "text": "Exploring different genres and improving my skills."
-                        },
-                        "es": {
-                            "title": "Tocar {{batería}}",
-                            "text": "Explorando diferentes géneros y mejorando mis habilidades."
+                            "title": "Aprendizaje sin {{Límites}}",
+                            "text": "Me gusta descubrir nuevas tecnologías, fortalecer mis habilidades y ampliar constantemente mis conocimientos."
                         }
                     }
                 }

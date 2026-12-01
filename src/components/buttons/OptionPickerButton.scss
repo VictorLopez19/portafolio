@@ -21,14 +21,6 @@ button.btn-option-picker-toggle {
         user-select: none;
         pointer-events: none;
     }
-
-    i.fa-caret-icon {
-        opacity: 0.7;
-        color: var(--theme-texts);
-        margin-left: 8px;
-        margin-bottom: 2px;
-        pointer-events: none;
-    }
 }
 
 button.btn-option-picker-toggle:hover {
@@ -40,9 +32,47 @@ button.btn-option-picker-toggle:hover {
     img, i.fa-icon {
         transform: scale(1.1);
     }
+}
 
-    i.fa-caret-icon {
-        opacity: 1;
+// Pista visual de que hay más opciones (por ejemplo, otro idioma): un aro que se expande cada cierto tiempo.
+button.btn-option-picker-toggle-hint {
+    div.btn-option-picker-icon {
+        position: relative;
+    }
+
+    div.btn-option-picker-icon::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: 100%;
+        border: 2px solid var(--theme-primary);
+        opacity: 0;
+        pointer-events: none;
+        animation: option-picker-hint 3s ease-out infinite;
+    }
+
+    &:hover, &[aria-expanded="true"] {
+        div.btn-option-picker-icon::after {
+            animation: none;
+        }
+    }
+}
+
+@keyframes option-picker-hint {
+    0% {
+        transform: scale(1);
+        opacity: 0.8;
+    }
+
+    55%, 100% {
+        transform: scale(1.75);
+        opacity: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    button.btn-option-picker-toggle-hint div.btn-option-picker-icon::after {
+        animation: none;
     }
 }
 
