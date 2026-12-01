@@ -1,0 +1,194 @@
+{
+    "title": {
+        "locales": {
+            "en": {
+                "title_short": "Awards",
+                "title_short_nav": "Achievements",
+                "title_long_prefix": "Here are my",
+                "title_long": "Career {{Achievements}}"
+            },
+            "es": {
+                "title_short": "Logros",
+                "title_short_nav": "Logros",
+                "title_long_prefix": "Aquí están mis",
+                "title_long": "{{Logros}} Profesionales"
+            }
+        }
+    },
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleCards",
+            "locales": {
+                "en": {
+                    "title": "Certifications"
+                },
+                "es": {
+                    "title": "Certificaciones"
+                }
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "desc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": null,
+                    "faIcon": "fa-brands fa-aws",
+                    "faIconColors": {
+                        "bg": "#232F3E",
+                        "fill": "#FF9900"
+                    },
+                    "date": {
+                        "year": 2026,
+                        "month": 9
+                    },
+                    "link": {
+                        "href": "https://www.credly.com/earner/earned/badge/d879c525-7ef6-4353-8d5a-cbc44a356f72",
+                        "tooltipString": "see_certification"
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "{{Amazon Web Services}}",
+                            "text": "AWS Academy Graduate - Cloud Foundations"
+                        },
+                        "es": {
+                            "title": "{{Amazon Web Services}}",
+                            "text": "Graduado de AWS Academy - Fundamentos de la Nube - Insignia de Formación"
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "img": null,
+                    "faIcon": "fa-solid fa-user-shield",
+                    "faIconColors": {
+                        "bg": "#312E81",
+                        "fill": "#A5B4FC"
+                    },
+                    "date": {
+                        "year": 2026,
+                        "month": 1
+                    },
+                    "link": {
+                        "href": "https://www.credly.com/earner/earned/badge/9e4e86c6-a3c0-4f8c-b81c-2d9b42c27a8b",
+                        "tooltipString": "see_certification"
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "{{Cybersecurity}}",
+                            "text": "Junior Cybersecurity Analyst Career Path"
+                        },
+                        "es": {
+                            "title": "{{Ciberseguridad}}",
+                            "text": "Trayectoria de formación de Analista Junior de Ciberseguridad"
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "img": null,
+                    "faIcon": "fa-brands fa-python",
+                    "faIconColors": {
+                        "bg": "#1E293B",
+                        "fill": "#FFD43B"
+                    },
+                    "date": {
+                        "year": 2024,
+                        "month": 7
+                    },
+                    "link": {
+                        "href": "https://www.credly.com/earner/earned/badge/2b70f3c2-f2fa-45b0-80c0-a0dcdb9692ab",
+                        "tooltipString": "see_certification"
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "{{Python}}",
+                            "text": "Python Essentials 1"
+                        },
+                        "es": {
+                            "title": "{{Python}}",
+                            "text": "Fundamentos de Python 1"
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "img": null,
+                    "faIcon": "fa-brands fa-python",
+                    "faIconColors": {
+                        "bg": "#1E293B",
+                        "fill": "#FFD43B"
+                    },
+                    "date": {
+                        "year": 2024,
+                        "month": 7
+                    },
+                    "link": {
+                        "href": "https://www.credly.com/earner/earned/badge/51f06294-53a0-44e8-a3bf-2a05f784c992",
+                        "tooltipString": "see_certification"
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "{{Python}}",
+                            "text": "Python Essentials 2"
+                        },
+                        "es": {
+                            "title": "{{Python}}",
+                            "text": "Fundamentos de Python 2"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "component": "ArticleThread",
+            "locales": {
+                "en": {
+                    "title": "Awards"
+                },
+                "es": {
+                    "title": "Premios"
+                }
+            },
+            "settings": {
+                "max_rows_collapse_threshold": 4,
+                "order_items_by": "date",
+                "order_items_sort": "desc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "date": {
+                        "year": 2026,
+                        "month": 5
+                    },
+                    "preview": {
+                        "links": [],
+                        "screenshots": [],
+                        "screenshotsAspectRatio": "",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "{{Ecobot}} – INNOVATEC 2026",
+                            "province": "Hidalgo",
+                            "country": "Mexico",
+                            "institution": "Instituto Tecnológico de Pachuca",
+                            "text": "Participated in the local stage of INNOVATEC 2026 with Ecobot, a project focused on the classification of solid waste using artificial intelligence and computer vision. The project received a favorable result, representing an important achievement in my academic and technological development."
+                        },
+                        "es": {
+                            "title": "{{Ecobot}} – INNOVATEC 2026",
+                            "province": "Hidalgo",
+                            "country": "México",
+                            "institution": "Instituto Tecnológico de Pachuca",
+                            "text": "Participé en la etapa local de INNOVATEC 2026 con Ecobot, un proyecto enfocado en la clasificación de residuos sólidos mediante inteligencia artificial y visión por computadora. El proyecto obtuvo un resultado favorable, representando un logro importante en mi desarrollo académico y tecnológico."
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

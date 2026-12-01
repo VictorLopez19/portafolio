@@ -1,0 +1,188 @@
+{
+    "title": {
+        "locales": {
+            "en": {
+                "title_short": "Welcome!",
+                "title_short_nav": "About me",
+                "title_long_prefix": "Hello...",
+                "title_long": "I'm {{Victor López!}}"
+            },
+            "es": {
+                "title_short": "¡Saludos!",
+                "title_short_nav": "Sobre mí",
+                "title_long_prefix": "Hola...",
+                "title_long": "Soy {{Victor López!}}"
+            }
+        }
+    },
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleInlineList",
+            "locales": {},
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc",
+                "display_as_list_if_width_is_lower_than": 380
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "label": "Pachuca de Soto – México",
+                    "link": {
+                        "href": "",
+                        "tooltipString": ""
+                    },
+                    "faIcon": "pi pi-map-marker"
+                },
+                {
+                    "id": 2,
+                    "label": "lopez.cvictor222.1922@gmail.com",
+                    "link": {
+                        "href": "mailto:lopez.cvictor222.1922@gmail.com",
+                        "tooltipString": "email_me"
+                    },
+                    "faIcon": "fa-regular fa-envelope"
+                },
+                {
+                    "id": 3,
+                    "label": "@VictorLopez19",
+                    "link": {
+                        "href": "https://github.com/VictorLopez19",
+                        "tooltipString": "see_on_github"
+                    },
+                    "faIcon": "fa-brands fa-github"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "component": "ArticleText",
+            "locales": {
+                "en": {
+                    "title": "{{A little bit}} about me..."
+                },
+                "es": {
+                    "title": "{{Un poco}} sobre mí..."
+                }
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": "images/pictures/about-texts-image-1.png",
+                    "faIcon": "",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "text": "<p>I’m a software developer specializing in {{Backend Development}}, IoT solutions, and network infrastructure. I work with Python, FastAPI, PHP, JavaScript, MySQL, and AWS, with experience integrating REST APIs, WebSockets, and embedded systems using ESP32.</p><p>My technical background combines software development, database management, network configuration, and hardware-software integration. I’m particularly interested in building scalable systems, connected devices, intelligent automation, and innovative technological solutions.</p><p>I’m always looking for new challenges and opportunities to turn ideas into impactful solutions.</p>"
+                        },
+                        "es": {
+                            "text": "<p>Soy desarrollador de software con enfoque en {{desarrollo Backend}}, soluciones IoT e infraestructura de redes. Trabajo con Python, FastAPI, PHP, JavaScript, MySQL y AWS, integrando APIs REST, WebSockets y sistemas embebidos con ESP32.</p><p>Mi perfil técnico combina desarrollo de software, administración de bases de datos, configuración de redes e integración de hardware y software. Tengo especial interés en construir sistemas escalables, dispositivos conectados, soluciones de automatización inteligente e infraestructura tecnológica.</p><p>Busco nuevos retos y oportunidades para transformar ideas en soluciones tecnológicas de impacto.</p>"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "component": "ArticleInfoList",
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc"
+            },
+            "locales": {
+                "en": {
+                    "title": "Personal {{interests}}"
+                },
+                "es": {
+                    "title": "Intereses {{personales}}"
+                }
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": null,
+                    "faIcon": "fa-solid fa-futbol",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Passion for {{Football}}",
+                            "text": "I enjoy practicing football, staying active, and continuously improving my skills on the field."
+                        },
+                        "es": {
+                            "title": "Pasión por el {{Fútbol}}",
+                            "text": "Disfruto practicar fútbol, mantenerme activo y mejorar constantemente mis habilidades dentro del campo."
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "img": null,
+                    "faIcon": "fa-solid fa-pen-ruler",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Designing {{Digital Experiences}}",
+                            "text": "I am interested in UX design, exploring ways to create intuitive, accessible, and engaging digital experiences."
+                        },
+                        "es": {
+                            "title": "Diseñando {{Experiencias Digitales}}",
+                            "text": "Me interesa el diseño UX y explorar formas de crear experiencias digitales intuitivas, accesibles y atractivas."
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "img": null,
+                    "faIcon": "fa-solid fa-video",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Creativity in {{Motion}}",
+                            "text": "I enjoy video editing, experimenting with creative techniques, and bringing ideas to life through visual content."
+                        },
+                        "es": {
+                            "title": "Creatividad en {{Movimiento}}",
+                            "text": "Disfruto la edición de video, experimentar con técnicas creativas y dar vida a ideas mediante contenido visual."
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "img": null,
+                    "faIcon": "fa-solid fa-graduation-cap",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Learning Without {{Limits}}",
+                            "text": "I enjoy discovering new technologies, strengthening my skills, and continuously expanding my knowledge."
+                        },
+                        "es": {
+                            "title": "Aprendizaje sin {{Límites}}",
+                            "text": "Me gusta descubrir nuevas tecnologías, fortalecer mis habilidades y ampliar constantemente mis conocimientos."
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

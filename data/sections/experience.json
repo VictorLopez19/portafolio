@@ -1,0 +1,84 @@
+{
+    "title": {
+        "locales": {
+            "en": {
+                "title_short": "Experience",
+                "title_short_nav": "Experience",
+                "title_long_prefix": "Summary of my",
+                "title_long": "{{Work}} Experience"
+            },
+            "es": {
+                "title_short": "Experiencia",
+                "title_short_nav": "Experiencia",
+                "title_long_prefix": "Resumen de mi",
+                "title_long": "Experiencia {{Laboral}}"
+            }
+        }
+    },
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleTimeline",
+            "locales": {},
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "dateStart"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": "",
+                    "faIcon": "fa-solid fa-screwdriver-wrench",
+                    "dateStart": {
+                        "year": 2025,
+                        "month": 12
+                    },
+                    "dateEnd": {
+                        "year": 2026,
+                        "month": 6
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "{{IT Support}} & Software Development",
+                            "province": "Hidalgo",
+                            "country": "Mexico",
+                            "institution": "Vicente Guerrero Elementary School",
+                            "text": "Participated in the School Technology Maintenance Program as part of my social service at Instituto Tecnológico de Pachuca, contributing to the maintenance of technological equipment and the improvement of the school's administrative processes.",
+                            "list": [
+                                "Performed preventive maintenance and troubleshooting on computer equipment.",
+                                "Configured computers, installed software, and verified network connectivity.",
+                                "Supported the maintenance and configuration of the school's Wi-Fi network.",
+                                "Collaborated in developing a system to register and manage the school's financial income."
+                            ],
+                            "tags": [
+                                "Technical Support",
+                                "Computer Networking",
+                                "Software Development",
+                                "Income Management"
+                            ]
+                        },
+                        "es": {
+                            "title": "{{Soporte Técnico}} y Desarrollo de Software",
+                            "province": "Hidalgo",
+                            "country": "México",
+                            "institution": "Escuela Primaria Vicente Guerrero",
+                            "text": "Participé en el Programa Escolar de Mantenimiento Tecnológico como parte de mi servicio social del Instituto Tecnológico de Pachuca, contribuyendo al mantenimiento de los equipos tecnológicos y a la mejora de los procesos administrativos de la escuela.",
+                            "list": [
+                                "Realicé mantenimiento preventivo y solución de problemas en equipos de cómputo.",
+                                "Configuré computadoras, instalé software y verifiqué la conectividad de red.",
+                                "Apoyé en el mantenimiento y configuración de la red Wi-Fi escolar.",
+                                "Colaboré en el desarrollo de un sistema para registrar y controlar los ingresos económicos de la escuela."
+                            ],
+                            "tags": [
+                                "Soporte Técnico",
+                                "Redes Informáticas",
+                                "Desarrollo de Software",
+                                "Gestión de Ingresos"
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

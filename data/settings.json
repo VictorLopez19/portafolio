@@ -1,0 +1,71 @@
+{
+    "developerSettings": {
+        "debugMode": false,
+        "fakeEmailRequests": false,
+        "stayOnThePreloaderScreen": false,
+        "version": "2.0.3"
+    },
+    "preloaderSettings": {
+        "enabled": true,
+        "title": "<strong>Victor</strong> López",
+        "subtitle": ""
+    },
+    "musicSettings": {
+        "enabled": true,
+        "audioUrl": "audio/background-music.mp3",
+        "volume": 0.3,
+        "autoplayOnFirstInteraction": false
+    },
+    "templateSettings": {
+        "animatedCursorEnabled": true,
+        "backgroundStyle": "animated",
+        "defaultLanguageId": "es",
+        "defaultThemeId": "light",
+        "fullscreenEnabled": true,
+        "showSpinnerOnThemeChange": true
+    },
+    "supportedLanguages": [
+        {
+            "name": "English",
+            "id": "en",
+            "flagUrl": "images/flags/en-us.png"
+        },
+        {
+            "name": "Español",
+            "id": "es",
+            "flagUrl": "images/flags/es-mx.png"
+        }
+    ],
+    "supportedThemes": [
+        {
+            "id": "light",
+            "icon": "fa-solid fa-moon",
+            "dark": true,
+            "locales": {
+                "en": {
+                    "name": "Dark Mode"
+                },
+                "es": {
+                    "name": "Modo Oscuro"
+                }
+            }
+        },
+        {
+            "id": "dark",
+            "icon": "fa-solid fa-sun",
+            "dark": false,
+            "locales": {
+                "en": {
+                    "name": "Light Mode"
+                },
+                "es": {
+                    "name": "Modo Claro"
+                }
+            }
+        }
+    ],
+    "imagesToCache": [
+        "images/pictures/profile-picture-dark.jpg",
+        "images/pictures/profile-picture-light.jpg"
+    ]
+}
