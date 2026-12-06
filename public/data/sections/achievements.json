@@ -55,14 +55,14 @@
                         },
                         "es": {
                             "title": "{{Amazon Web Services}}",
-                            "text": "Graduado de AWS Academy - Fundamentos de la Nube - Insignia de Formación"
+                            "text": "Graduado de AWS Academy · Fundamentos de la nube"
                         }
                     }
                 },
                 {
                     "id": 2,
                     "img": null,
-                    "faIcon": "fa-solid fa-user-shield",
+                    "faIcon": "fa-solid fa-shield-halved",
                     "faIconColors": {
                         "bg": "#312E81",
                         "fill": "#A5B4FC"
@@ -82,7 +82,7 @@
                         },
                         "es": {
                             "title": "{{Ciberseguridad}}",
-                            "text": "Trayectoria de formación de Analista Junior de Ciberseguridad"
+                            "text": "Ruta de formación de Analista Junior de Ciberseguridad"
                         }
                     }
                 },
@@ -147,10 +147,10 @@
             "component": "ArticleThread",
             "locales": {
                 "en": {
-                    "title": "Awards"
+                    "title": "Competitions"
                 },
                 "es": {
-                    "title": "Premios"
+                    "title": "Competencias"
                 }
             },
             "settings": {
@@ -177,14 +177,26 @@
                             "province": "Hidalgo",
                             "country": "Mexico",
                             "institution": "Instituto Tecnológico de Pachuca",
-                            "text": "Participated in the local stage of INNOVATEC 2026 with Ecobot, a project focused on the classification of solid waste using artificial intelligence and computer vision. The project received a favorable result, representing an important achievement in my academic and technological development."
+                            "text": "We presented Ecobot at the local stage of {{INNOVATEC 2026}}, a smart solid waste classifier that combines artificial intelligence, computer vision and an ESP32. The system analyzes each item, identifies what kind of waste it is and sorts it automatically, helping make recycling faster and more accurate. We demonstrated it working live in front of the judges and earned a favorable result, one of the biggest milestones of my academic journey. Ecobot separates waste into these categories:",
+                            "list": [
+                                "Aluminum",
+                                "Plastic",
+                                "Paper",
+                                "Inorganic waste"
+                            ]
                         },
                         "es": {
                             "title": "{{Ecobot}} – INNOVATEC 2026",
                             "province": "Hidalgo",
                             "country": "México",
                             "institution": "Instituto Tecnológico de Pachuca",
-                            "text": "Participé en la etapa local de INNOVATEC 2026 con Ecobot, un proyecto enfocado en la clasificación de residuos sólidos mediante inteligencia artificial y visión por computadora. El proyecto obtuvo un resultado favorable, representando un logro importante en mi desarrollo académico y tecnológico."
+                            "text": "Presentamos Ecobot en la etapa local de {{INNOVATEC 2026}}, un clasificador inteligente de residuos sólidos que combina inteligencia artificial, visión por computadora y un ESP32. El sistema analiza cada objeto, identifica qué tipo de residuo es y lo separa de forma automática, ayudando a que el reciclaje sea más rápido y preciso. Demostramos su funcionamiento en vivo frente al jurado y obtuvimos un resultado favorable, uno de los mayores logros de mi trayectoria académica. Ecobot separa los residuos en estas categorías:",
+                            "list": [
+                                "Aluminio",
+                                "Plástico",
+                                "Papel",
+                                "Residuos inorgánicos"
+                            ]
                         }
                     }
                 }

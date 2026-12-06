@@ -22,22 +22,25 @@
             "locales": {
                 "en": {
                     "category_all": "All",
-                    "category_apps": "Apps",
+                    "category_iot": "IoT",
                     "category_web": "Web",
-                    "category_utilities": "Utilities"
+                    "category_vg": "Videogames",
+                    "category_ia": "IA"
                 },
                 "es": {
                     "category_all": "Todo",
-                    "category_apps": "Apps",
+                    "category_iot": "IoT",
                     "category_web": "Web",
-                    "category_utilities": "Utilidades"
+                    "category_vg": "Videojuegos",
+                    "category_ia": "IA"
                 }
             },
             "settings": {
                 "categorize_by": [
-                    "category_apps",
+                    "category_iot",
                     "category_web",
-                    "category_utilities"
+                    "category_ia",
+                    "category_vg"
                 ],
                 "order_items_by": "id",
                 "order_items_sort": "asc"
@@ -45,246 +48,248 @@
             "items": [
                 {
                     "id": 1,
-                    "categoryId": "category_utilities",
-                    "img": "images/pictures/portfolio-project-logo-3.png",
-                    "faIcon": "",
+                    "categoryId": "category_iot",
+                    "img": "images/pictures/novatrack-logo.png",
+                    "faIcon": "fa-solid fa-gamepad",
                     "faIconColors": {
-                        "bg": "",
-                        "fill": ""
+                        "bg": "#2E2282",
+                        "fill": "#C3CCFF"
                     },
                     "preview": {
                         "links": [
                             {
-                                "href": "https://github.com",
+                                "href": "https://github.com/VictorLopez19/novatrack",
                                 "tooltipString": "see_on_github",
                                 "faIcon": "fa-brands fa-github"
-                            },
-                            {
-                                "href": "https://npm.com",
-                                "tooltipString": "see_on_npm",
-                                "faIcon": "fa-brands fa-npm"
                             }
                         ],
                         "screenshots": [
-                            "images/pictures/screenshot-demo-landscape-1.png",
-                            "images/pictures/screenshot-demo-landscape-2.png",
-                            "images/pictures/screenshot-demo-landscape-3.png",
-                            "images/pictures/screenshot-demo-landscape-4.png",
-                            "images/pictures/screenshot-demo-landscape-5.png"
+                            "images/pictures/screenshot-novatrack-1.jpg",
+                            "images/pictures/screenshot-novatrack-2.jpg",
+                            "images/pictures/screenshot-novatrack-3.jpg",
+                            "images/pictures/screenshot-novatrack-4.jpg",
+                            "images/pictures/screenshot-novatrack-5.png",
+                            "images/pictures/screenshot-novatrack-6.png",
+                            "images/pictures/screenshot-novatrack-7.png",
+                            "images/pictures/screenshot-novatrack-8.png",
+                            "images/pictures/screenshot-novatrack-9.png",
+                            "images/pictures/screenshot-novatrack-10.png"
                         ],
                         "screenshotsAspectRatio": "16:9",
-                        "youtubeVideo": "https://www.youtube.com/watch?v=PnV8p1xm7-o"
+                        "youtubeVideo": ""
                     },
                     "locales": {
                         "en": {
-                            "title": "BrainPulse",
-                            "text": "A <b>RESTful API</b> backend built with <b>Node.js</b>, designed for high-performance data processing and real-time event handling.",
+                            "title": "Nova Track",
+                            "text": "A web-based control platform for <b>operating and monitoring an IoT excavator in real time</b>. Features dual virtual joysticks, <b>VR mode</b>, AI-powered voice commands using OpenAI and Gemini, and secure PIN-based sessions managed through an administrator.",
                             "tags": [
-                                "API",
-                                "REST",
-                                "Backend"
+                                "IoT",
+                                "WebSockets",
+                                "AI",
+                                "VR"
                             ]
                         },
                         "es": {
-                            "text": "Una <b>API RESTful</b> construida con <b>Node.js</b>, diseñada para el procesamiento de datos de alto rendimiento y la gestión de eventos en tiempo real.",
+                            "title": "Nova Track",
+                            "text": "Una plataforma web para <b>controlar y monitorear una excavadora IoT en tiempo real</b>. Integra doble joystick virtual, <b>modo de realidad virtual</b>, comandos de voz mediante IA con OpenAI y Gemini, y sesiones seguras por PIN administradas desde un panel de administración.",
                             "tags": [
-                                "API",
-                                "REST",
-                                "Backend"
+                                "IoT",
+                                "WebSockets",
+                                "IA",
+                                "VR"
                             ]
                         }
                     }
                 },
                 {
                     "id": 2,
-                    "categoryId": "category_apps",
-                    "img": "images/pictures/portfolio-project-logo-7.png",
-                    "faIcon": "",
+                    "categoryId": "category_ia",
+                    "img": "images/pictures/novatrack-api-logo.png",
+                    "faIcon": "fa-solid fa-server",
                     "faIconColors": {
-                        "bg": "",
-                        "fill": ""
+                        "bg": "#130F3D",
+                        "fill": "#C3CCFF"
                     },
                     "preview": {
                         "links": [
                             {
-                                "href": "https://apple.com",
-                                "tooltipString": "see_on_app_store",
-                                "faIcon": "fa-brands fa-apple"
-                            },
-                            {
-                                "href": "https://google.com",
-                                "tooltipString": "see_on_google_play",
-                                "faIcon": "fa-brands fa-google-play"
+                                "href": "https://github.com/VictorLopez19/api_vehiculo_iot",
+                                "tooltipString": "see_on_github",
+                                "faIcon": "fa-brands fa-github"
                             }
                         ],
                         "screenshots": [
-                            "images/pictures/screenshot-demo-portrait-1.png",
-                            "images/pictures/screenshot-demo-portrait-2.png",
-                            "images/pictures/screenshot-demo-portrait-3.png",
-                            "images/pictures/screenshot-demo-portrait-4.png",
-                            "images/pictures/screenshot-demo-portrait-5.png",
-                            "images/pictures/screenshot-demo-portrait-6.png"
-                        ],
-                        "screenshotsAspectRatio": "9:16",
-                        "youtubeVideo": "https://www.youtube.com/watch?v=TfgBHC5gvTI"
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "MailM8",
-                            "text": "A cross-platform email client built with <b>Flutter</b>, providing efficient communication with an intuitive UI for <b>managing emails</b>.",
-                            "tags": [
-                                "Flutter",
-                                "E-mail",
-                                "Communication"
-                            ]
-                        },
-                        "es": {
-                            "text": "Un cliente de correo electrónico multiplataforma construido con <b>Flutter</b>, que ofrece comunicación eficiente y una interfaz intuitiva para la <b>gestión de correos electrónicos</b>.",
-                            "tags": [
-                                "Flutter",
-                                "Correo",
-                                "Comunicación"
-                            ]
-                        }
-                    }
-                },
-                {
-                    "id": 3,
-                    "categoryId": "category_apps",
-                    "img": "images/pictures/portfolio-project-logo-6.png",
-                    "faIcon": "",
-                    "faIconColors": {
-                        "bg": "",
-                        "fill": ""
-                    },
-                    "preview": {
-                        "links": [
-                            {
-                                "href": "https://apple.com",
-                                "tooltipString": "see_on_app_store",
-                                "faIcon": "fa-brands fa-apple"
-                            },
-                            {
-                                "href": "https://google.com",
-                                "tooltipString": "see_on_google_play",
-                                "faIcon": "fa-brands fa-google-play"
-                            }
-                        ],
-                        "screenshots": [
-                            "images/pictures/screenshot-demo-landscape-1.png",
-                            "images/pictures/screenshot-demo-landscape-2.png",
-                            "images/pictures/screenshot-demo-landscape-3.png",
-                            "images/pictures/screenshot-demo-landscape-4.png",
-                            "images/pictures/screenshot-demo-landscape-5.png"
+                            "images/pictures/screenshot-api-1.png",
+                            "images/pictures/screenshot-api-2.png",
+                            "images/pictures/screenshot-api-3.png"
                         ],
                         "screenshotsAspectRatio": "16:9",
                         "youtubeVideo": ""
                     },
                     "locales": {
                         "en": {
-                            "title": "Light Blue",
-                            "text": "A fully-featured productivity app developed with <b>React Native</b>, enabling users to organize tasks, notes, and projects across multiple devices. It offers <b>cloud sync</b>, intuitive UI, and collaboration features.",
+                            "title": "IoT Vehicle API",
+                            "text": "A cloud-hosted <b>FastAPI backend</b> providing 21 REST endpoints, MySQL database operations through stored procedures on Amazon RDS, and <b>WebSocket communication</b> for real-time vehicle control. Includes an <b>AI-powered endpoint</b> that interprets natural language commands and translates them into vehicle movements. Deployed on AWS EC2.",
                             "tags": [
-                                "React",
-                                "Organization",
-                                "Notes"
+                                "FastAPI",
+                                "AWS",
+                                "MySQL",
+                                "WebSockets",
+                                "AI"
                             ]
                         },
                         "es": {
-                            "text": "Una app de productividad con todas las funciones, desarrollada con <b>React Native</b>, que permite a los usuarios organizar tareas, notas y proyectos en varios dispositivos. Ofrece <b>sincronización en la nube</b>, interfaz intuitiva y características de colaboración.",
+                            "title": "API Vehículo IoT",
+                            "text": "Un backend en la nube desarrollado con <b>FastAPI</b>, que ofrece 21 endpoints REST, operaciones con MySQL mediante procedimientos almacenados en Amazon RDS y <b>comunicación WebSocket</b> para el control del vehículo en tiempo real. Incorpora un <b>endpoint con IA</b> que interpreta instrucciones en lenguaje natural y las convierte en movimientos del vehículo. Desplegado en AWS EC2.",
                             "tags": [
-                                "React",
-                                "Organización",
-                                "Notas"
+                                "FastAPI",
+                                "AWS",
+                                "MySQL",
+                                "WebSockets",
+                                "IA"
                             ]
                         }
                     }
                 },
                 {
-                    "id": 4,
-                    "categoryId": "category_web",
-                    "img": "images/pictures/portfolio-project-logo-1.png",
-                    "faIcon": "",
+                    "id": 3,
+                    "categoryId": "category_ia",
+                    "img": "images/pictures/ecobot-logo.png",
+                    "faIcon": "fa-solid fa-recycle",
                     "faIconColors": {
-                        "bg": "",
-                        "fill": ""
+                        "bg": "#5B3FD6",
+                        "fill": "#C3CCFF"
                     },
                     "preview": {
-                        "links": [
-                            {
-                                "href": "https://cash.com",
-                                "tooltipString": "open_website",
-                                "faIcon": "fa-solid fa-link"
-                            }
-                        ],
-                        "screenshots": [],
-                        "screenshotsAspectRatio": "",
-                        "youtubeVideo": "https://www.youtube.com/watch?v=MQe_MoJ7Iww"
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "SmartCash",
-                            "text": "A finance website built using <b>Next.js</b>, allowing users to <b>track budgets</b> and manage their money with interactive charts and insights.",
-                            "tags": [
-                                "Next.js",
-                                "Finance",
-                                "Money"
-                            ]
-                        },
-                        "es": {
-                            "title": "SmartCash",
-                            "text": "Un sitio web financiero construido con <b>Next.js</b>, que permite a los usuarios <b>seguir presupuestos</b> y gestionar su dinero con gráficos interactivos e ideas.",
-                            "tags": [
-                                "Next.js",
-                                "Finanzas",
-                                "Dinero"
-                            ]
-                        }
-                    }
-                },
-                {
-                    "id": 5,
-                    "categoryId": "category_apps",
-                    "img": "images/pictures/portfolio-project-logo-2.png",
-                    "faIcon": "",
-                    "faIconColors": {
-                        "bg": "",
-                        "fill": ""
-                    },
-                    "preview": {
-                        "links": [
-                            {
-                                "href": "https://apple.com",
-                                "tooltipString": "see_on_app_store",
-                                "faIcon": "fa-brands fa-apple"
-                            },
-                            {
-                                "href": "https://google.com",
-                                "tooltipString": "see_on_google_play",
-                                "faIcon": "fa-brands fa-google-play"
-                            }
-                        ],
+                        "links": [],
                         "screenshots": [],
                         "screenshotsAspectRatio": "",
                         "youtubeVideo": ""
                     },
                     "locales": {
                         "en": {
-                            "title": "Snappy",
-                            "text": "A powerful photography app designed with <b>Swift</b> for iOS and Android, featuring <b>advanced camera controls</b>, editing tools, and AI-powered filters for quick photo enhancements.",
+                            "title": "Ecobot",
+                            "text": "An automated waste classification project that combines <b>computer vision and TensorFlow</b> to identify plastic, metal, glass, and paper. Integrates an <b>ESP32-based control system</b> with servomotors to sort materials according to the classification results. Presented at the local stage of <b>INNOVATEC 2026</b>, receiving a favorable evaluation.",
                             "tags": [
-                                "Swift",
-                                "Photography",
-                                "Camera"
+                                "TensorFlow",
+                                "Computer Vision",
+                                "ESP32",
+                                "AI"
                             ]
                         },
                         "es": {
-                            "title": "Snappy",
-                            "text": "Una app de fotografía potente diseñada con <b>Swift</b> para iOS y Android, con <b>controles avanzados de cámara</b>, herramientas de edición y filtros potenciados por IA para mejoras rápidas de fotos.",
+                            "title": "Ecobot",
+                            "text": "Un proyecto de clasificación automatizada de residuos que combina <b>visión por computadora y TensorFlow</b> para identificar plástico, metal, vidrio y papel. Integra un <b>sistema de control basado en ESP32</b> y servomotores para separar los materiales según los resultados de la clasificación. Presentado en la etapa local de <b>INNOVATEC 2026</b>, donde obtuvo una evaluación favorable.",
                             "tags": [
-                                "Swift",
-                                "Fotografía",
-                                "Cámara"
+                                "TensorFlow",
+                                "Visión por computadora",
+                                "ESP32",
+                                "IA"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "categoryId": "category_vg",
+                    "img": "images/pictures/survivalWar-logo.png",
+                    "faIcon": "fa-solid fa-microchip",
+                    "faIconColors": {
+                        "bg": "#2E2282",
+                        "fill": "#C3CCFF"
+                    },
+                    "preview": {
+                        "links": [
+                            {
+                                "href": "https://victorlopez19.github.io/survival_war/",
+                                "tooltipString": "open_website",
+                                "faIcon": "fa-solid fa-link"
+                            },
+                            {
+                                "href": "https://github.com/VictorLopez19/survival_war",
+                                "tooltipString": "see_on_github",
+                                "faIcon": "fa-brands fa-github"
+                            }
+                        ],
+                        "screenshots": [
+                            "images/pictures/screenshot-survivalwar-1.png",
+                            "images/pictures/screenshot-survivalwar-2.png",
+                            "images/pictures/screenshot-survivalwar-3.png",
+                            "images/pictures/screenshot-survivalwar-4.png",
+                            "images/pictures/screenshot-survivalwar-5.png",
+                            "images/pictures/screenshot-survivalwar-6.png"
+                        ],
+                        "screenshotsAspectRatio": "16:9",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Survival War",
+                            "text": "A 3D zombie survival game where the goal is to <b>eliminate as many zombies as possible</b> before time runs out. Developed with <b>Three.js</b> for 3D graphics, <b>JavaScript</b> for game logic, and <b>HTML5</b> and <b>CSS3</b> for the interface and gameplay experience.",
+                            "tags": [
+                                "Three JS",
+                                "JavaScript",
+                                "HTML5",
+                                "CSS3"
+                            ]
+                        },
+                        "es": {
+                            "title": "Survival War",
+                            "text": "Un videojuego 3D de supervivencia zombi cuyo objetivo es <b>eliminar la mayor cantidad de zombis posible</b> antes de que termine el tiempo. Desarrollado con <b>Three.js</b> para los gráficos 3D, <b>JavaScript</b> para la lógica del juego y <b>HTML5</b> y <b>CSS3</b> para la interfaz y experiencia de juego.",
+                            "tags": [
+                                "Three JS",
+                                "JavaScript",
+                                "HTML5",
+                                "CSS3"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "id": 5,
+                    "categoryId": "category_web",
+                    "img": "images/pictures/nexora-logo.png",
+                    "faIcon": "fa-solid fa-users-gear",
+                    "faIconColors": {
+                        "bg": "#130F3D",
+                        "fill": "#C3CCFF"
+                    },
+                    "preview": {
+                        "links": [],
+                        "screenshots": [
+                            "images/pictures/screenshot-nexora-1.png",
+                            "images/pictures/screenshot-nexora-2.png",
+                            "images/pictures/screenshot-nexora-3.png",
+                            "images/pictures/screenshot-nexora-4.png",
+                            "images/pictures/screenshot-nexora-5.png",
+                            "images/pictures/screenshot-nexora-6.png",
+                            "images/pictures/screenshot-nexora-7.png",
+                            "images/pictures/screenshot-nexora-8.png"
+                        ],
+                        "screenshotsAspectRatio": "16:9",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "NEXORA",
+                            "text": "A <b>PHP</b>-based user management system featuring dynamic tables with <b>Fetch API</b>, pagination, search, and user registration and editing. Integrates a <b>SOAP</b> web service, external weather and country APIs, and automated <b>PDF reports</b> using dompdf.",
+                            "tags": [
+                                "PHP",
+                                "SOAP",
+                                "JavaScript",
+                                "Fetch API",
+                                "dompdf"
+                            ]
+                        },
+                        "es": {
+                            "title": "NEXORA",
+                            "text": "Sistema de gestión de usuarios desarrollado en <b>PHP</b>, con tablas dinámicas mediante <b>Fetch API</b>, paginación, búsqueda y registro y edición de usuarios. Integra un servicio web <b>SOAP</b>, APIs externas de clima y países, y generación automática de <b>reportes PDF</b> con dompdf.",
+                            "tags": [
+                                "PHP",
+                                "SOAP",
+                                "JavaScript",
+                                "Fetch API",
+                                "dompdf"
                             ]
                         }
                     }
@@ -292,41 +297,47 @@
                 {
                     "id": 6,
                     "categoryId": "category_web",
-                    "img": "images/pictures/portfolio-project-logo-5.png",
-                    "faIcon": "",
+                    "img": "images/pictures/eis-logo.png",
+                    "faIcon": "fa-solid fa-mask",
                     "faIconColors": {
-                        "bg": "",
-                        "fill": ""
+                        "bg": "#5B3FD6",
+                        "fill": "#C3CCFF"
                     },
                     "preview": {
-                        "links": [
-                            {
-                                "href": "https://google.com",
-                                "tooltipString": "open_website",
-                                "faIcon": "fa-solid fa-link"
-                            }
+                        "links": [],
+                        "screenshots": [
+                            "images/pictures/screenshot-eis-1.png",
+                            "images/pictures/screenshot-eis-2.png",
+                            "images/pictures/screenshot-eis-3.png",
+                            "images/pictures/screenshot-eis-4.png",
+                            "images/pictures/screenshot-eis-5.png",
+                            "images/pictures/screenshot-eis-6.png",
+                            "images/pictures/screenshot-eis-7.png"
                         ],
-                        "screenshots": [],
-                        "screenshotsAspectRatio": "",
+                        "screenshotsAspectRatio": "16:9",
                         "youtubeVideo": ""
                     },
                     "locales": {
                         "en": {
-                            "title": "Sweet Scoops",
-                            "text": "A recipe website built with <b>WordPress</b> and WooCommerce, featuring a rich collection of <b>dessert recipes</b> and an integrated e-commerce platform.",
+                            "title": "English Information System",
+                            "text": "An academic management platform developed for the Foreign Languages Coordination at Tec de Pachuca. Built with <b>PHP</b>, <b>MySQL</b>, and <b>JavaScript</b>, it manages English course enrollments, grades, academic progress, internal messaging, and PDF reports through role-based access for administrators, teachers, and students.",
                             "tags": [
-                                "WooCommerce",
-                                "Food",
-                                "Desserts"
+                                "PHP",
+                                "MySQL",
+                                "JavaScript",
+                                "HTML5",
+                                "CSS3"
                             ]
                         },
                         "es": {
-                            "title": "Sweet Scoops",
-                            "text": "Un sitio web de recetas construido con <b>WordPress</b> y WooCommerce, con una rica colección de <b>recetas de postres</b> y una plataforma de comercio electrónico integrada.",
+                            "title": "English Information System",
+                            "text": "Plataforma de gestión académica desarrollada para la Coordinación de Lenguas Extranjeras del Tec de Pachuca. Utiliza <b>PHP</b>, <b>MySQL</b> y <b>JavaScript</b> para administrar inscripciones, calificaciones, avance académico, mensajería interna y reportes PDF, con acceso por roles para administrativos, docentes y alumnos.",
                             "tags": [
-                                "WooCommerce",
-                                "Comida",
-                                "Postres"
+                                "PHP",
+                                "MySQL",
+                                "JavaScript",
+                                "HTML5",
+                                "CSS3"
                             ]
                         }
                     }
@@ -334,129 +345,46 @@
                 {
                     "id": 7,
                     "categoryId": "category_web",
-                    "img": "",
-                    "faIcon": "fa-solid fa-guitar",
+                    "img": "images/pictures/roomscape-logo.png",
+                    "faIcon": "fa-solid fa-cart-shopping",
                     "faIconColors": {
-                        "bg": "#7671AA",
-                        "fill": "#EEEEEE"
-                    },
-                    "preview": {
-                        "links": [
-                            {
-                                "href": "https://google.com",
-                                "tooltipString": "open_website",
-                                "faIcon": "fa-solid fa-link"
-                            }
-                        ],
-                        "screenshots": [],
-                        "screenshotsAspectRatio": "",
-                        "youtubeVideo": ""
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "RockVerse",
-                            "text": "A dynamic music and entertainment website developed with <b>Django</b>, showcasing rock music news, events, and <b>streaming content</b>.",
-                            "tags": [
-                                "Django",
-                                "Music",
-                                "Rock"
-                            ]
-                        },
-                        "es": {
-                            "title": "RockVerse",
-                            "text": "Un sitio web dinámico de música y entretenimiento desarrollado con <b>Django</b>, que muestra noticias de música rock, eventos y <b>contenido en streaming</b>.",
-                            "tags": [
-                                "Django",
-                                "Música",
-                                "Rock"
-                            ]
-                        }
-                    }
-                },
-                {
-                    "id": 8,
-                    "categoryId": "category_utilities",
-                    "img": "images/pictures/portfolio-project-logo-4.png",
-                    "faIcon": "",
-                    "faIconColors": {
-                        "bg": "",
-                        "fill": ""
+                        "bg": "#2E2282",
+                        "fill": "#C3CCFF"
                     },
                     "preview": {
                         "links": [],
-                        "screenshots": [],
-                        "screenshotsAspectRatio": "",
-                        "youtubeVideo": "https://www.youtube.com/watch?v=bf3Lz33nHy0"
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "Soccer Analytics",
-                            "text": "An AI-powered sports analytics platform built with <b>Python</b> and <b>TensorFlow</b>, offering detailed soccer <b>predictions</b> and team management tools.",
-                            "tags": [
-                                "AI",
-                                "Prediction",
-                                "Soccer"
-                            ]
-                        },
-                        "es": {
-                            "title": "Soccer Analytics",
-                            "text": "Una plataforma de análisis deportivo impulsada por IA construida con <b>Python</b> y <b>TensorFlow</b>, que ofrece <b>predicciones</b> detalladas de fútbol y herramientas de gestión de equipos.",
-                            "tags": [
-                                "IA",
-                                "Predicción",
-                                "Fútbol"
-                            ]
-                        }
-                    }
-                },
-                {
-                    "id": 9,
-                    "categoryId": "category_apps",
-                    "img": "",
-                    "faIcon": "fa-solid fa-truck-fast",
-                    "faIconColors": {
-                        "bg": "#007396",
-                        "fill": "#EEEEEE"
-                    },
-                    "preview": {
-                        "links": [
-                            {
-                                "href": "https://apple.com",
-                                "tooltipString": "see_on_app_store",
-                                "faIcon": "fa-brands fa-apple"
-                            },
-                            {
-                                "href": "https://google.com",
-                                "tooltipString": "see_on_google_play",
-                                "faIcon": "fa-brands fa-google-play"
-                            },
-                            {
-                                "href": "https://windows.com",
-                                "tooltipString": "see_on_windows_store",
-                                "faIcon": "fa-brands fa-windows"
-                            }
+                        "screenshots": [
+                            "images/pictures/screenshot-roomscape-1.png",
+                            "images/pictures/screenshot-roomscape-2.png",
+                            "images/pictures/screenshot-roomscape-3.png",
+                            "images/pictures/screenshot-roomscape-4.png",
+                            "images/pictures/screenshot-roomscape-5.png",
+                            "images/pictures/screenshot-roomscape-6.png"
                         ],
-                        "screenshots": [],
-                        "screenshotsAspectRatio": "",
+                        "screenshotsAspectRatio": "16:9",
                         "youtubeVideo": ""
                     },
                     "locales": {
                         "en": {
-                            "title": "QuickDrop",
-                            "text": "A cross-platform delivery app built with <b>React Native</b> and a <b>Node.js backend</b>, featuring <b>real-time tracking</b> and seamless integration with multiple platforms.",
+                            "title": "Room Scape",
+                            "text": "A web-based reservation management system developed with <b>.NET</b>, <b>MySQL</b>, and <b>JavaScript</b>. It provides an interface built with <b>HTML5</b> and <b>CSS3</b> to manage escape room bookings, availability, and reservation information.",
                             "tags": [
-                                "React Native",
-                                "Delivery",
-                                "Real-Time Tracking"
+                                ".NET",
+                                "MySQL",
+                                "JavaScript",
+                                "HTML5",
+                                "CSS3"
                             ]
                         },
                         "es": {
-                            "title": "QuickDrop",
-                            "text": "Una app de entregas multiplataforma construida con <b>React Native</b> y un backend de <b>Node.js</b>, con <b>seguimiento en tiempo real</b> e integración perfecta en múltiples plataformas.",
+                            "title": "Room Scape",
+                            "text": "Sistema web de gestión de reservaciones desarrollado con <b>.NET</b>, <b>MySQL</b> y <b>JavaScript</b>. Cuenta con una interfaz construida con <b>HTML5</b> y <b>CSS3</b> para administrar reservas, disponibilidad de salas e información de los clientes.",
                             "tags": [
-                                "React Native",
-                                "Entrega",
-                                "Seguimiento"
+                                ".NET",
+                                "MySQL",
+                                "JavaScript",
+                                "HTML5",
+                                "CSS3"
                             ]
                         }
                     }

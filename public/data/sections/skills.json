@@ -30,8 +30,8 @@
                     "img": "",
                     "faIcon": "fa-solid fa-code",
                     "faIconColors": {
-                        "bg": "",
-                        "fill": "#F8FAFC"
+                        "bg": "#2E2282",
+                        "fill": "#C3CCFF"
                     },
                     "date": {
                         "year": null,
@@ -57,8 +57,8 @@
                     "img": "",
                     "faIcon": "fa-solid fa-server",
                     "faIconColors": {
-                        "bg": "",
-                        "fill": "#F8FAFC"
+                        "bg": "#2E2282",
+                        "fill": "#C3CCFF"
                     },
                     "date": {
                         "year": null,
@@ -84,8 +84,8 @@
                     "img": "",
                     "faIcon": "fa-solid fa-database",
                     "faIconColors": {
-                        "bg": "",
-                        "fill": "#F8FAFC"
+                        "bg": "#2E2282",
+                        "fill": "#C3CCFF"
                     },
                     "date": {
                         "year": null,
@@ -111,8 +111,8 @@
                     "img": "",
                     "faIcon": "fa-solid fa-network-wired",
                     "faIconColors": {
-                        "bg": "",
-                        "fill": "#F8FAFC"
+                        "bg": "#2E2282",
+                        "fill": "#C3CCFF"
                     },
                     "date": {
                         "year": null,
@@ -138,8 +138,8 @@
                     "img": "",
                     "faIcon": "fa-solid fa-microchip",
                     "faIconColors": {
-                        "bg": "",
-                        "fill": "#F8FAFC"
+                        "bg": "#2E2282",
+                        "fill": "#C3CCFF"
                     },
                     "date": {
                         "year": null,
