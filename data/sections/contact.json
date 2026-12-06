@@ -143,6 +143,28 @@
                             "title": "TikTok"
                         }
                     }
+                },
+                {
+                    "id": 5,
+                    "faIcon": "fa-brands fa-github",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "label": "@VictorLopez19",
+                    "link": {
+                        "href": "https://github.com/VictorLopez19",
+                        "tooltipString": "see_on_github"
+                    },
+                    "copyToClipboardButton": false,
+                    "locales": {
+                        "en": {
+                            "title": "GitHub"
+                        },
+                        "es": {
+                            "title": "GitHub"
+                        }
+                    }
                 }
             ]
         }

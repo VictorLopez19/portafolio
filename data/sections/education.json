@@ -5,13 +5,13 @@
                 "title_short": "Education",
                 "title_short_nav": "Education",
                 "title_long_prefix": "This is my",
-                "title_long": "{{Academic}} Background"
+                "title_long": "{{Education}} Background"
             },
             "es": {
                 "title_short": "Educación",
                 "title_short_nav": "Educación",
                 "title_long_prefix": "Esta es mi",
-                "title_long": "{{Formación}} Académica"
+                "title_long": "{{Formación}} Educativa"
             }
         }
     },
@@ -46,12 +46,12 @@
                             "province": "Hidalgo",
                             "country": "Mexico",
                             "institution": "Instituto Tecnológico de Pachuca",
-                            "text": "Currently pursuing a degree in [[Computer Systems Engineering]], developing knowledge and practical skills in software development, databases, computer networks, backend technologies, and the integration of emerging technologies.",
+                            "text": "A program focused on building software end to end, application development, databases, networks, IoT and artificial intelligence. It's where projects like [[Nova Track]] and [[Ecobot]] turned theory into working prototypes.",
                             "list": [
-                                "Software Development",
-                                "Database Management",
-                                "Computer Networks",
-                                "Internet of Things (IoT)",
+                                "Software and API Development",
+                                "Relational Databases",
+                                "Computer Networks (Cisco)",
+                                "IoT & Embedded Systems",
                                 "Artificial Intelligence"
                             ],
                             "tags": [
@@ -67,12 +67,12 @@
                             "province": "Hidalgo",
                             "country": "México",
                             "institution": "Instituto Tecnológico de Pachuca",
-                            "text": "Actualmente curso la carrera de [[Ingeniería en Sistemas Computacionales]], desarrollando conocimientos y habilidades prácticas en desarrollo de software, bases de datos, redes informáticas, tecnologías backend e integración de tecnologías emergentes.",
+                            "text": "Una carrera enfocada en construir software de punta a punta, desarrollo de aplicaciones, bases de datos, redes, IoT e inteligencia artificial. Aquí proyectos como [[Nova Track]] y [[Ecobot]] convirtieron la teoría en prototipos funcionales.",
                             "list": [
-                                "Desarrollo de software",
-                                "Gestión de bases de datos",
-                                "Redes informáticas",
-                                "Internet de las Cosas (IoT)",
+                                "Desarrollo de software y APIs",
+                                "Bases de datos relacionales",
+                                "Redes de computadoras (Cisco)",
+                                "IoT y sistemas embebidos",
                                 "Inteligencia artificial"
                             ],
                             "tags": [

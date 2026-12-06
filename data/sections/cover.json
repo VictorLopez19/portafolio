@@ -117,11 +117,11 @@
                     "locales": {
                         "en": {
                             "title": "Passion for {{Football}}",
-                            "text": "I enjoy practicing football, staying active, and continuously improving my skills on the field."
+                            "text": "On the pitch I recharge, stay active and keep improving match after match."
                         },
                         "es": {
                             "title": "Pasión por el {{Fútbol}}",
-                            "text": "Disfruto practicar fútbol, mantenerme activo y mejorar constantemente mis habilidades dentro del campo."
+                            "text": "En la cancha recargo energía, me mantengo activo y sigo mejorando partido a partido."
                         }
                     }
                 },
@@ -136,18 +136,18 @@
                     "locales": {
                         "en": {
                             "title": "Designing {{Digital Experiences}}",
-                            "text": "I am interested in UX design, exploring ways to create intuitive, accessible, and engaging digital experiences."
+                            "text": "I care about interfaces that are clear, accessible and enjoyable, and I like prototyping them in Figma."
                         },
                         "es": {
                             "title": "Diseñando {{Experiencias Digitales}}",
-                            "text": "Me interesa el diseño UX y explorar formas de crear experiencias digitales intuitivas, accesibles y atractivas."
+                            "text": "Me importan las interfaces claras, accesibles y agradables, y disfruto prototiparlas en Figma."
                         }
                     }
                 },
                 {
                     "id": 3,
                     "img": null,
-                    "faIcon": "fa-solid fa-video",
+                    "faIcon": "fa-solid fa-film",
                     "faIconColors": {
                         "bg": "",
                         "fill": ""
@@ -155,18 +155,18 @@
                     "locales": {
                         "en": {
                             "title": "Creativity in {{Motion}}",
-                            "text": "I enjoy video editing, experimenting with creative techniques, and bringing ideas to life through visual content."
+                            "text": "Video editing is my creative playground, I experiment with techniques to tell ideas through visuals."
                         },
                         "es": {
                             "title": "Creatividad en {{Movimiento}}",
-                            "text": "Disfruto la edición de video, experimentar con técnicas creativas y dar vida a ideas mediante contenido visual."
+                            "text": "La edición de video es mi campo de juegos creativo, experimento con técnicas para contar ideas con imágenes."
                         }
                     }
                 },
                 {
                     "id": 4,
                     "img": null,
-                    "faIcon": "fa-solid fa-graduation-cap",
+                    "faIcon": "fa-solid fa-rocket",
                     "faIconColors": {
                         "bg": "",
                         "fill": ""
@@ -174,11 +174,11 @@
                     "locales": {
                         "en": {
                             "title": "Learning Without {{Limits}}",
-                            "text": "I enjoy discovering new technologies, strengthening my skills, and continuously expanding my knowledge."
+                            "text": "Every project is an excuse to learn something new, from AI and cloud to cybersecurity."
                         },
                         "es": {
                             "title": "Aprendizaje sin {{Límites}}",
-                            "text": "Me gusta descubrir nuevas tecnologías, fortalecer mis habilidades y ampliar constantemente mis conocimientos."
+                            "text": "Cada proyecto es una excusa para aprender algo nuevo, desde IA y nube hasta ciberseguridad."
                         }
                     }
                 }

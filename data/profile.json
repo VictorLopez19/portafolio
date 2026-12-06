@@ -18,6 +18,8 @@
             ]
         },
         "es": {
+            "localized_name": "Victor López",
+            "localized_name_stylized": " [[Victor {{López}}]]",
             "status_message_available_for_freelance": "¡Disponible para freelance!",
             "roles": [
                 "Desarrollador Backend",
